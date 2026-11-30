@@ -1791,6 +1791,48 @@ export const disney: Film[] = [
         "episodes": 30
       }
     ]
+  },
+  {
+    "slug": "vudi-vudpekker-1999",
+    "kpId": 0,
+    "source": {
+      "provider": "vk",
+      "id": "-217873238_456245029",
+      "title": "Вуди Вудпеккер (1999) — все серии",
+      "duration": 65365
+    },
+    "title": "Вуди Вудпеккер",
+    "titleOrig": "The New Woody Woodpecker Show",
+    "year": 1999,
+    "kind": "serial",
+    "duration": null,
+    "rating": 6.9,
+    "genres": [
+      "мультфильм",
+      "комедия",
+      "семейный"
+    ],
+    "countries": [
+      "США"
+    ],
+    "poster": "/films/disney/vudi-vudpekker-1999.webp",
+    "backdrop": "/films/disney/vudi-vudpekker-1999-bg.webp",
+    "short": "Фирменный смех, проделки неутомимого дятла и истории про пингвинёнка Чилли Вилли — все 3 сезона",
+    "description": "Новые приключения неунывающего дятла Вуди, его подруги Винни, ворчливого моржа Уолли, коварного стервятника Базза и пингвинёнка Чилли Вилли. В плеере — полная подборка: все 3 сезона (53 серии).",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": 23
+      },
+      {
+        "season": 2,
+        "episodes": 17
+      },
+      {
+        "season": 3,
+        "episodes": 13
+      }
+    ]
   }
 ];
 

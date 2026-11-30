@@ -162,6 +162,24 @@
       "description": "Диснеевские воздушные приключения: медведь-лётчик Балу возит грузы на «Седой утке», отбиваясь от воздушных пиратов и помогая юному Киту Облачному.",
       "voiceovers": [],
       "episodes": 30
+    },
+    {
+      "ask": { "title": "Вуди Вудпеккер", "year": 1999 },
+      "kpId": 0,
+      "type": "serial",
+      "title": "Вуди Вудпеккер",
+      "titleOrig": "The New Woody Woodpecker Show",
+      "year": 1999,
+      "kpRating": 6.9,
+      "duration": null,
+      "genres": ["мультфильм", "комедия", "семейный"],
+      "countries": ["США"],
+      "poster": "https://image.tmdb.org/t/p/w780/oizXc3SnlSWDqPMmfe4koUj4RRo.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vdcuZ7YHLemlTZ5NPfbctumWIg2.jpg",
+      "short": "Фирменный смех, проделки неутомимого дятла и истории про пингвинёнка Чилли Вилли — все 3 сезона",
+      "description": "Новые приключения неунывающего дятла Вуди, его подруги Винни, ворчливого моржа Уолли, коварного стервятника Базза и пингвинёнка Чилли Вилли. В плеере — полная подборка: все 3 сезона (53 серии).",
+      "voiceovers": [],
+      "episodes": 53
     }
   ]
 }

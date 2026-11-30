@@ -6246,6 +6246,210 @@
           }
         ]
       }
+    },
+    {
+      "ask": {
+        "title": "Вуди Вудпеккер",
+        "year": 1999
+      },
+      "kpId": 0,
+      "type": "serial",
+      "title": "Вуди Вудпеккер",
+      "titleOrig": "The New Woody Woodpecker Show",
+      "year": 1999,
+      "kpRating": 6.9,
+      "duration": null,
+      "genres": [
+        "мультфильм",
+        "комедия",
+        "семейный"
+      ],
+      "countries": [
+        "США"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w780/oizXc3SnlSWDqPMmfe4koUj4RRo.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vdcuZ7YHLemlTZ5NPfbctumWIg2.jpg",
+      "short": "Фирменный смех, проделки неутомимого дятла и истории про пингвинёнка Чилли Вилли — все 3 сезона",
+      "description": "Новые приключения неунывающего дятла Вуди, его подруги Винни, ворчливого моржа Уолли, коварного стервятника Базза и пингвинёнка Чилли Вилли. В плеере — полная подборка: все 3 сезона (53 серии).",
+      "voiceovers": [],
+      "seasons": {
+        "seasons": [
+          {
+            "name": "1",
+            "series": [
+              {
+                "episode": 1
+              },
+              {
+                "episode": 2
+              },
+              {
+                "episode": 3
+              },
+              {
+                "episode": 4
+              },
+              {
+                "episode": 5
+              },
+              {
+                "episode": 6
+              },
+              {
+                "episode": 7
+              },
+              {
+                "episode": 8
+              },
+              {
+                "episode": 9
+              },
+              {
+                "episode": 10
+              },
+              {
+                "episode": 11
+              },
+              {
+                "episode": 12
+              },
+              {
+                "episode": 13
+              },
+              {
+                "episode": 14
+              },
+              {
+                "episode": 15
+              },
+              {
+                "episode": 16
+              },
+              {
+                "episode": 17
+              },
+              {
+                "episode": 18
+              },
+              {
+                "episode": 19
+              },
+              {
+                "episode": 20
+              },
+              {
+                "episode": 21
+              },
+              {
+                "episode": 22
+              },
+              {
+                "episode": 23
+              }
+            ]
+          },
+          {
+            "name": "2",
+            "series": [
+              {
+                "episode": 1
+              },
+              {
+                "episode": 2
+              },
+              {
+                "episode": 3
+              },
+              {
+                "episode": 4
+              },
+              {
+                "episode": 5
+              },
+              {
+                "episode": 6
+              },
+              {
+                "episode": 7
+              },
+              {
+                "episode": 8
+              },
+              {
+                "episode": 9
+              },
+              {
+                "episode": 10
+              },
+              {
+                "episode": 11
+              },
+              {
+                "episode": 12
+              },
+              {
+                "episode": 13
+              },
+              {
+                "episode": 14
+              },
+              {
+                "episode": 15
+              },
+              {
+                "episode": 16
+              },
+              {
+                "episode": 17
+              }
+            ]
+          },
+          {
+            "name": "3",
+            "series": [
+              {
+                "episode": 1
+              },
+              {
+                "episode": 2
+              },
+              {
+                "episode": 3
+              },
+              {
+                "episode": 4
+              },
+              {
+                "episode": 5
+              },
+              {
+                "episode": 6
+              },
+              {
+                "episode": 7
+              },
+              {
+                "episode": 8
+              },
+              {
+                "episode": 9
+              },
+              {
+                "episode": 10
+              },
+              {
+                "episode": 11
+              },
+              {
+                "episode": 12
+              },
+              {
+                "episode": 13
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
