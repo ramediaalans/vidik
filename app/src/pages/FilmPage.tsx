@@ -7,6 +7,7 @@ import { clearMark, formatMark, getMark, watchKey } from '../media/watchProgress
 import { ExternalVideoPlayer } from '../components/ExternalVideoPlayer';
 import { TvSet } from '../components/TvSet';
 import { findFilm, salon, disney } from '../data/films';
+import { plural } from '../v2/plural';
 
 export function FilmPage({ group }: { group: 'salon' | 'disney' }) {
   const { slug } = useParams();
@@ -96,7 +97,12 @@ export function FilmPage({ group }: { group: 'salon' | 'disney' }) {
                   <span className="chip" key={g}>{g}</span>
                 ))}
                 {film.duration ? <span className="chip">{film.duration} мин</span> : null}
-                {totalEpisodes ? <span className="chip">{seasons.length} сезона · {totalEpisodes} серий</span> : null}
+                {totalEpisodes ? (
+                  <span className="chip">
+                    {seasons.length} {plural(seasons.length, 'сезон', 'сезона', 'сезонов')} · {totalEpisodes}{' '}
+                    {plural(totalEpisodes, 'серия', 'серии', 'серий')}
+                  </span>
+                ) : null}
                 {film.countries.length ? <span className="chip">{film.countries.join(', ')}</span> : null}
               </div>
 

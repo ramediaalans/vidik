@@ -1567,16 +1567,16 @@ export const disney: Film[] = [
     "kpId": 0,
     "source": {
       "provider": "vk",
-      "id": "-182437809_456244273",
-      "title": "Настоящие охотники за привидениями. 1 сезон",
-      "duration": 17174
+      "id": "-100084161_456245039",
+      "title": "Настоящие охотники за привидениями. Все сезоны и серии",
+      "duration": 184169
     },
     "title": "Настоящие охотники за привидениями",
     "titleOrig": "The Real Ghostbusters",
     "year": 1986,
     "kind": "serial",
     "duration": null,
-    "rating": null,
+    "rating": 7.7,
     "genres": [
       "мультфильм",
       "комедия",
@@ -1587,12 +1587,36 @@ export const disney: Film[] = [
     ],
     "poster": "/films/disney/nastoyaschie-ohotniki-za-privideniyami-1986.webp",
     "backdrop": "/films/disney/nastoyaschie-ohotniki-za-privideniyami-1986-bg.webp",
-    "short": "Протонные ранцы, Лиггер и ловушки для призраков — мультсериал по легендарному фильму",
-    "description": "Четвёрка охотников за привидениями вместе с духом-обжорой Лиггером расчищает Нью-Йорк от потусторонней нечисти.",
+    "short": "Протонные ранцы, Лизун и ловушки для призраков — все 7 сезонов культового мультсериала",
+    "description": "Питер Венкман, Рэй Стэнц, Игон Спенглер и Уинстон Зеддмор вместе с секретаршей Жанин и духом-обжорой Лизуном защищают Нью-Йорк от потусторонней нечисти. В плеере — полная коллекция: все 7 сезонов (140 серий).",
     "seasons": [
       {
         "season": 1,
         "episodes": 13
+      },
+      {
+        "season": 2,
+        "episodes": 65
+      },
+      {
+        "season": 3,
+        "episodes": 13
+      },
+      {
+        "season": 4,
+        "episodes": 8
+      },
+      {
+        "season": 5,
+        "episodes": 21
+      },
+      {
+        "season": 6,
+        "episodes": 16
+      },
+      {
+        "season": 7,
+        "episodes": 4
       }
     ]
   },
