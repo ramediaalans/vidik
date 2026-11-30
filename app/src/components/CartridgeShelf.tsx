@@ -80,13 +80,13 @@ export function CartridgeShelf() {
           >
             {romCart[rom.id] ? (
               <span className="cart__pic">
-                <img src={asset(romCart[rom.id])} alt="" width={640} height={380} loading="lazy" decoding="async" />
+                <img src={asset(romCart[rom.id])} alt="" loading="lazy" decoding="async" />
               </span>
             ) : null}
             <span className="cart__label">
               <span className="cart__art">
                 {romArt[rom.id] ? (
-                  <img src={asset(romArt[rom.id])} alt="" width={900} height={678} loading="lazy" decoding="async" />
+                  <img src={asset(romArt[rom.id])} alt="" loading="lazy" decoding="async" />
                 ) : (
                   <span className="cart__artStub pixel">{rom.platform.split(' ')[0]}</span>
                 )}

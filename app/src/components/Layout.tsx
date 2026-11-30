@@ -150,7 +150,7 @@ export function Header() {
       >
         <div className="vmenu__media" aria-hidden="true">
           {menuMedia && [...ROOMS.map((r) => r.image), ...MORE.map((m) => m.image)].map((src) => (
-            <img key={src} src={asset(src)} alt="" width={1672} height={941} className={src === preview ? 'is-on' : ''} loading="lazy" />
+            <img key={src} src={asset(src)} alt="" className={src === preview ? 'is-on' : ''} loading="lazy" />
           ))}
         </div>
         <div className="vmenu__inner">
@@ -192,7 +192,7 @@ export function Footer() {
   return (
     <footer className="vfoot">
       <div className="vfoot__media" aria-hidden="true">
-        <img src={asset('/images/v2/vhs-eject.webp')} alt="" width={1376} height={768} loading="lazy" decoding="async" />
+        <img src={asset('/images/v2/vhs-eject.webp')} alt="" loading="lazy" decoding="async" />
       </div>
       <div className="container vfoot__inner">
         <div className="vfoot__top" data-reveal>

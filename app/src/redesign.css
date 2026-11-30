@@ -1042,12 +1042,11 @@ input.btn::placeholder {
 }
 .wcard--cart {
   height: clamp(150px, 13vw, 200px);
-  aspect-ratio: 640 / 380;
   overflow: visible;
 }
 .wcard--cart img {
   height: 100%;
-  width: 100%;
+  width: auto;
   max-width: none;
   object-fit: contain;
   filter: drop-shadow(0 14px 22px rgba(0, 0, 0, 0.55));

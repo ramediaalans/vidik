@@ -201,13 +201,13 @@ export function EveningBuilder() {
       {item.image?.includes('/carts/') ? (
         // Картриджи горизонтальные — ставим их на ребро, чтобы не резать.
         <span className="eve__cart">
-          <img src={asset(item.image)} alt={`Картридж: ${item.title}`} width={640} height={380} loading="lazy" decoding="async" />
+          <img src={asset(item.image)} alt={`Картридж: ${item.title}`} loading="lazy" decoding="async" />
         </span>
       ) : item.image ? (
-        <img src={asset(item.image)} alt={`Обложка: ${item.title}`} width={400} height={600} loading="lazy" decoding="async" />
+        <img src={asset(item.image)} alt={`Обложка: ${item.title}`} loading="lazy" decoding="async" />
       ) : (
         <span className="eve__tape" aria-hidden="true">
-          <img src={asset('/ui/cassette.webp')} alt="" width={253} height={360} loading="lazy" decoding="async" />
+          <img src={asset('/ui/cassette.webp')} alt="" loading="lazy" decoding="async" />
         </span>
       )}
       <span className="eve__txt">

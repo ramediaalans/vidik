@@ -102,7 +102,7 @@ export function SearchPage() {
       {list.slice(0, limit).map((f) => (
         <Link className="card" key={f.slug} to={`${base}/${f.slug}`}>
           <div className="card__media">
-            {f.poster ? <img src={img(f.poster)} alt={f.title} width={400} height={600} loading="lazy" decoding="async" /> : null}
+            {f.poster ? <img src={img(f.poster)} alt={f.title} loading="lazy" /> : null}
           </div>
           <div className="card__body">
             <h3 className="card__title">{f.title}</h3>
@@ -184,13 +184,10 @@ export function SearchPage() {
           <div className="grid grid--3">
             {res!.game.slice(0, limit).map((r) => {
               const pic = romCart[r.id] ?? romArt[r.id];
-              const isCart = Boolean(romCart[r.id]);
               return (
                 <Link className="card" key={r.id} to={`/igry/${r.id}`}>
                   <div className="card__media">
-                    {pic ? (
-                      <img src={img(pic)} alt={r.title} width={isCart ? 640 : 900} height={isCart ? 380 : 678} loading="lazy" decoding="async" />
-                    ) : null}
+                    {pic ? <img src={img(pic)} alt={r.title} loading="lazy" /> : null}
                   </div>
                   <div className="card__body">
                     <h3 className="card__title">{r.nick || r.title}</h3>
@@ -264,7 +261,7 @@ export function SearchPage() {
             {res!.story.slice(0, limit).map((s) => (
               <Link className="card" key={s.id} to="/istorii">
                 <div className="card__media">
-                  <img src={asset(s.image)} alt={s.alt} width={1200} height={900} loading="lazy" decoding="async" />
+                  <img src={asset(s.image)} alt={s.alt} loading="lazy" />
                 </div>
                 <div className="card__body">
                   <h3 className="card__title">{s.title}</h3>

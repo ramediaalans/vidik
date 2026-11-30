@@ -37,7 +37,7 @@ export function DisneyPage() {
               <Link key={f.slug} className="toon" to={`/multklub/${f.slug}`}>
                 <span className="toon__art">
                   {f.poster ? (
-                    <img src={asset(f.poster)} alt={`Постер: ${f.title}`} width={400} height={600} loading="lazy" decoding="async" />
+                    <img src={asset(f.poster)} alt={`Постер: ${f.title}`} loading="lazy" decoding="async" />
                   ) : null}
                   <span className="toon__year pixel">{f.year}</span>
                 </span>
