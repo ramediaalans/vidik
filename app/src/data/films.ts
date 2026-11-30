@@ -979,9 +979,9 @@ export const disney: Film[] = [
     "kpId": 81426,
     "source": {
       "provider": "vk",
-      "id": "-227283941_456240163",
+      "id": "-58264493_456240812",
       "title": "Утиные истории — все серии (1987–1990)",
-      "duration": 136980
+      "duration": 133414
     },
     "title": "Утиные истории",
     "titleOrig": "DuckTales",
