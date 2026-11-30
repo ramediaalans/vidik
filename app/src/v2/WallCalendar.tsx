@@ -179,7 +179,7 @@ export function WallCalendar() {
                 <div className="wcal__tapes">
                   {sheet.tapes.map((t) => (
                     <Link key={t.key} to={t.to} className="wcal__tape">
-                      {t.image ? <img src={asset(t.image)} alt={`Обложка: ${t.title}`} loading="lazy" decoding="async" /> : <span className="wcal__noimg" />}
+                      {t.image ? <img src={asset(t.image)} alt={`Обложка: ${t.title}`} width={400} height={600} loading="lazy" decoding="async" /> : <span className="wcal__noimg" />}
                       <span className="wcal__t">{t.title}</span>
                       <span className="wcal__s mono">{t.sub}</span>
                     </Link>
@@ -197,7 +197,7 @@ export function WallCalendar() {
                   {carts.map((c) => (
                     <Link key={c.key} to={c.to} className="wcal__cart" title={c.title}>
                       <span className={`wcal__cimg${c.isCart ? ' is-cart' : ''}`}>
-                        {c.image ? <img src={asset(c.image)} alt={`Картридж: ${c.title}`} loading="lazy" decoding="async" /> : null}
+                        {c.image ? <img src={asset(c.image)} alt={`Картридж: ${c.title}`} width={c.isCart ? 640 : 900} height={c.isCart ? 380 : 678} loading="lazy" decoding="async" /> : null}
                       </span>
                       <span className="wcal__t">{c.title}</span>
                       <span className="wcal__s mono">{c.sub}</span>

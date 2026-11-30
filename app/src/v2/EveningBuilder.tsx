@@ -84,8 +84,8 @@ const NOTES: Record<Slot, Record<Who, string[]>> = {
 };
 
 // У большинства треков в коллекции нет года — эпоху определяем по исполнителю.
-const EARLY = /modern talking|c\.? ?c\.? ?catch|bad boys blue|blue sys|sandra|^joy$|fancy|savage|boney|kaoma|laid back|sabrina|baccara|ottawan|dschinghis|secret service|shocking blue|a-ha|alphavil|esireless|eurythmics|branigan|samanta|silent circle|mike mareen|london beat|pet shop|opus|esposito|radiorama|huntington|lian ross|lion ross|linda jo|patty ryan|roger meno|jason donovan|ken lazio|ce mc|tiggy|bam bee|key west|pam'n'pat|mr\.zivago|savage|laura|snap|technotronic|технология|кино|агата/i;
-const LATE = /каста|многоточие|krec|городская тоска|bokser|mr maloy|маршал|демо|стрелки/i;
+const EARLY = /modern talking|c\.? ?c\.? ?catch|bad boys blue|blue sys|sandra|^joy$|fancy|savage|boney|kaoma|laid back|sabrina|baccara|ottawan|dschinghis|secret service|shocking blue|a-ha|alphavil|desireless|eurythmics|branigan|samantha|silent circle|mike mareen|londonbeat|pet shop|opus|esposito|radiorama|huntington|lian ross|linda jo|patty ryan|roger meno|jason donovan|ken laszlo|ice mc|gazebo|baby's gang|tiggy|bam bee|key west|pam'n'pat|mr\.? ?zivago|laura|snap|technotronic|технология|кино|агата/i;
+const LATE = /каста|многоточие|krec|городская тоска|боксёр|bokser|mr\.? ?maloy|маршал|демо|стрелки/i;
 export function trackEra(t: { artist: string; year?: number }): Era {
   if (t.year) return t.year < 1995 ? 'early' : t.year < 2000 ? 'mid' : 'late';
   if (LATE.test(t.artist)) return 'late';
@@ -201,13 +201,13 @@ export function EveningBuilder() {
       {item.image?.includes('/carts/') ? (
         // Картриджи горизонтальные — ставим их на ребро, чтобы не резать.
         <span className="eve__cart">
-          <img src={asset(item.image)} alt={`Картридж: ${item.title}`} loading="lazy" decoding="async" />
+          <img src={asset(item.image)} alt={`Картридж: ${item.title}`} width={640} height={380} loading="lazy" decoding="async" />
         </span>
       ) : item.image ? (
-        <img src={asset(item.image)} alt={`Обложка: ${item.title}`} loading="lazy" decoding="async" />
+        <img src={asset(item.image)} alt={`Обложка: ${item.title}`} width={400} height={600} loading="lazy" decoding="async" />
       ) : (
         <span className="eve__tape" aria-hidden="true">
-          <img src={asset('/ui/cassette.webp')} alt="" loading="lazy" decoding="async" />
+          <img src={asset('/ui/cassette.webp')} alt="" width={253} height={360} loading="lazy" decoding="async" />
         </span>
       )}
       <span className="eve__txt">

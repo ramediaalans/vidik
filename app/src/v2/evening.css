@@ -90,14 +90,14 @@
 .eve__item .eve__cart img,
 .eve__item:hover .eve__cart img,
 .eve__item:focus-visible .eve__cart img {
-  width: 96px; height: auto; max-width: none; object-fit: contain;
+  width: 96px; height: 57px; max-width: none; object-fit: contain;
   transform: rotate(-90deg); border-radius: 3px; box-shadow: none;
   filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.5));
 }
 .eve__item:hover .eve__cart, .eve__item:focus-visible .eve__cart { transform: translateY(-3px) rotate(-1.5deg); }
 @media (max-width: 860px) {
   .eve__cart { width: 56px; height: 76px; }
-  .eve__item .eve__cart img, .eve__item:hover .eve__cart img { width: 76px; height: auto; }
+  .eve__item .eve__cart img, .eve__item:hover .eve__cart img { width: 76px; height: 45px; }
 }
 
 .mix { display: grid; gap: 24px; }

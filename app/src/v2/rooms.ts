@@ -64,7 +64,7 @@ export const ROOMS: Room[] = [
 export type MoreLink = { to: string; label: string; note: string; image: string };
 
 export const MORE: MoreLink[] = [
-  { to: '/muzyka', label: 'Музыка', note: 'Кассетник, Webamp и сборник с радио', image: '/images/music/section-music.webp' },
+  { to: '/muzyka', label: 'Музыка', note: 'Магнитофон, кассеты и сборник с радио', image: '/images/music/section-music.webp' },
   { to: '/istorii', label: 'Истории', note: 'Короткие тексты о быте', image: '/images/stories/section-stories.webp' },
   { to: '/nostalgiya', label: 'Ностальгия', note: 'Собери свой вечер', image: '/images/ui/hero-night.webp' },
   { to: '/retrointernet', label: 'Ретроинтернет', note: 'Модем, чаты и первые сайты', image: '/images/games/section-games.webp' },

@@ -35,6 +35,14 @@ export const tracks: Track[] = [
     duration: 189
   },
   {
+    id: "bokser-feat-yana-sedaya-bokser-feat-yana-sedaya-slepoy-muzyk",
+    file: "music/bokser-feat-yana-sedaya-bokser-feat-yana-sedaya-slepoy-muzyk.mp3",
+    artist: "Боксёр feat. Яна Седая",
+    title: "Слепой музыкант",
+    year: 2004,
+    duration: 308
+  },
+  {
     id: "gorodskaya-toska-pokazhi-fuck",
     file: "music/gorodskaya-toska-pokazhi-fuck.mp3",
     artist: "Городская тоска",
@@ -67,14 +75,14 @@ export const tracks: Track[] = [
   {
     id: "diskoteka-avariya-i-d-malikov-zakolebal-ty",
     file: "music/diskoteka-avariya-i-d-malikov-zakolebal-ty.mp3",
-    artist: "Дискотека авария и Д.Маликов",
+    artist: "Дискотека Авария и Д. Маликов",
     title: "Заколебал ты",
     duration: 275
   },
   {
     id: "diskoteka-avariya-i-i-kupala-kostroma",
     file: "music/diskoteka-avariya-i-i-kupala-kostroma.mp3",
-    artist: "Дискотека Авария и И.Купала",
+    artist: "Дискотека Авария и И. Купала",
     title: "Кострома",
     duration: 183
   },
@@ -118,7 +126,7 @@ export const tracks: Track[] = [
   {
     id: "kasta-radost-bitvy",
     file: "music/kasta-radost-bitvy.mp3",
-    artist: "КАСТА",
+    artist: "Каста",
     title: "Радость битвы",
     album: "ФЕНИКС",
     year: 2005,
@@ -193,14 +201,14 @@ export const tracks: Track[] = [
     id: "neizvestnyy-ispolnitel-kto-stoit-za-etim-russian-version",
     file: "music/neizvestnyy-ispolnitel-kto-stoit-za-etim-russian-version.mp3",
     artist: "Неизвестный исполнитель",
-    title: "Кто стоит за этим (russian version)",
+    title: "Кто стоит за этим (Russian Version)",
     duration: 234
   },
   {
     id: "neizvestnyy-ispolnitel-nashi-lyudi",
     file: "music/neizvestnyy-ispolnitel-nashi-lyudi.mp3",
     artist: "Неизвестный исполнитель",
-    title: "nashi lyudi",
+    title: "Наши люди",
     duration: 226
   },
   {
@@ -213,7 +221,7 @@ export const tracks: Track[] = [
   {
     id: "ruki-vverh-aleshka",
     file: "music/ruki-vverh-aleshka.mp3",
-    artist: "Руки вверх !",
+    artist: "Руки Вверх!",
     title: "Алешка",
     duration: 198
   },
@@ -228,7 +236,7 @@ export const tracks: Track[] = [
     id: "strelki-vesna",
     file: "music/strelki-vesna.mp3",
     artist: "Стрелки",
-    title: "Весна !",
+    title: "Весна!",
     duration: 245
   },
   {
@@ -253,66 +261,73 @@ export const tracks: Track[] = [
     duration: 198
   },
   {
+    id: "unlimeted-no-limits",
+    file: "music/unlimeted-no-limits.mp3",
+    artist: "2 Unlimited",
+    title: "No Limit",
+    duration: 211
+  },
+  {
     id: "a-ha-take-on-me",
     file: "music/a-ha-take-on-me.mp3",
     artist: "A-Ha",
-    title: "Take On Me",
+    title: "Take on Me",
     duration: 219
-  },
-  {
-    id: "ace-of-base-lucky-love",
-    file: "music/ace-of-base-lucky-love.mp3",
-    artist: "Ace of base",
-    title: "Lucky love",
-    duration: 175
-  },
-  {
-    id: "ace-of-base-the-sign",
-    file: "music/ace-of-base-the-sign.mp3",
-    artist: "Ace of base",
-    title: "The sign",
-    duration: 192
-  },
-  {
-    id: "ace-of-base-wheel-of-fortune",
-    file: "music/ace-of-base-wheel-of-fortune.mp3",
-    artist: "Ace of base",
-    title: "Wheel of fortune",
-    duration: 205
   },
   {
     id: "ace-of-base-all-that-she-wants",
     file: "music/ace-of-base-all-that-she-wants.mp3",
-    artist: "Ace Of Base",
+    artist: "Ace of Base",
     title: "All That She Wants",
     duration: 216
   },
   {
     id: "ace-of-base-happy-nation",
     file: "music/ace-of-base-happy-nation.mp3",
-    artist: "Ace Of Base",
+    artist: "Ace of Base",
     title: "Happy Nation",
     album: "The Best Hits Of 90’s",
     duration: 246
   },
   {
+    id: "ace-of-base-lucky-love",
+    file: "music/ace-of-base-lucky-love.mp3",
+    artist: "Ace of Base",
+    title: "Lucky Love",
+    duration: 175
+  },
+  {
+    id: "ace-of-base-the-sign",
+    file: "music/ace-of-base-the-sign.mp3",
+    artist: "Ace of Base",
+    title: "The Sign",
+    duration: 192
+  },
+  {
+    id: "ace-of-base-wheel-of-fortune",
+    file: "music/ace-of-base-wheel-of-fortune.mp3",
+    artist: "Ace of Base",
+    title: "Wheel of Fortune",
+    duration: 205
+  },
+  {
     id: "alphavile-big-in-japan",
     file: "music/alphavile-big-in-japan.mp3",
-    artist: "Alphavile",
+    artist: "Alphaville",
     title: "Big in Japan",
     duration: 230
   },
   {
     id: "aqua-barbie-girl",
     file: "music/aqua-barbie-girl.mp3",
-    artist: "AQUA",
+    artist: "Aqua",
     title: "Barbie Girl",
     duration: 195
   },
   {
     id: "baby-s-gans-challenger",
     file: "music/baby-s-gans-challenger.mp3",
-    artist: "Baby's gans",
+    artist: "Baby's Gang",
     title: "Challenger",
     duration: 318
   },
@@ -334,14 +349,14 @@ export const tracks: Track[] = [
     id: "bad-boys-blue-kiss-you-all-over",
     file: "music/bad-boys-blue-kiss-you-all-over.mp3",
     artist: "Bad Boys Blue",
-    title: "Kiss You All Over..",
+    title: "Kiss You All Over",
     duration: 353
   },
   {
     id: "bad-boys-blue-kisses-tears",
     file: "music/bad-boys-blue-kisses-tears.mp3",
     artist: "Bad Boys Blue",
-    title: "Kisses&Tears",
+    title: "Kisses & Tears",
     duration: 234
   },
   {
@@ -355,7 +370,7 @@ export const tracks: Track[] = [
     id: "bam-bee-bam-bam-bam",
     file: "music/bam-bee-bam-bam-bam.mp3",
     artist: "Bam Bee",
-    title: "Bam bam bam",
+    title: "Bam Bam Bam",
     duration: 271
   },
   {
@@ -383,8 +398,15 @@ export const tracks: Track[] = [
     id: "blue-system-romeo-juliett",
     file: "music/blue-system-romeo-juliett.mp3",
     artist: "Blue System",
-    title: "Romeo & Juliett",
+    title: "Romeo & Juliet",
     duration: 302
+  },
+  {
+    id: "blue-systrem-she-s-a-lady",
+    file: "music/blue-systrem-she-s-a-lady.mp3",
+    artist: "Blue System",
+    title: "She's a Lady",
+    duration: 298
   },
   {
     id: "blue-system-sorry-little-sarah",
@@ -394,25 +416,10 @@ export const tracks: Track[] = [
     duration: 310
   },
   {
-    id: "blue-systrem-she-s-a-lady",
-    file: "music/blue-systrem-she-s-a-lady.mp3",
-    artist: "Blue Systrem",
-    title: "She's a lady",
-    duration: 298
-  },
-  {
-    id: "bokser-feat-yana-sedaya-bokser-feat-yana-sedaya-slepoy-muzyk",
-    file: "music/bokser-feat-yana-sedaya-bokser-feat-yana-sedaya-slepoy-muzyk.mp3",
-    artist: "Bokser Feat Yana Sedaya",
-    title: "Боксёр Feat Яна Седая - Слепой Музыкант",
-    year: 2004,
-    duration: 308
-  },
-  {
     id: "boney-m-daddy-cool",
     file: "music/boney-m-daddy-cool.mp3",
-    artist: "Boney M",
-    title: "Daddy cool",
+    artist: "Boney M.",
+    title: "Daddy Cool",
     duration: 231
   },
   {
@@ -444,25 +451,25 @@ export const tracks: Track[] = [
     duration: 244
   },
   {
-    id: "c-c-catch-i-van-lose-my-heart-tonight",
-    file: "music/c-c-catch-i-van-lose-my-heart-tonight.mp3",
-    artist: "C. C. Catch",
-    title: "I van lose my heart tonight",
-    duration: 209
+    id: "c-c-catch-cause-you-are-young",
+    file: "music/c-c-catch-cause-you-are-young.mp3",
+    artist: "C.C. Catch",
+    title: "'Cause You Are Young",
+    duration: 282
   },
   {
-    id: "c-c-catch-one-night-enough-ext-vrs",
-    file: "music/c-c-catch-one-night-enough-ext-vrs.mp3",
-    artist: "C. C. Catch",
-    title: "One Night Enough (Ext vrs)",
-    duration: 313
+    id: "c-c-catch-good-guys-only-win-in-movies",
+    file: "music/c-c-catch-good-guys-only-win-in-movies.mp3",
+    artist: "C.C. Catch",
+    title: "Good Guys Only Win In Movies",
+    duration: 342
   },
   {
-    id: "c-c-catch-you-can-t-run-away-from-it-2",
-    file: "music/c-c-catch-you-can-t-run-away-from-it-2.mp3",
-    artist: "C. C. Catch",
-    title: "You Can't Run Away From It",
-    duration: 193
+    id: "c-c-catch-heaven-and-hell",
+    file: "music/c-c-catch-heaven-and-hell.mp3",
+    artist: "C.C. Catch",
+    title: "Heaven And Hell",
+    duration: 222
   },
   {
     id: "c-c-catch-i-can-lose-my-heart-tonight",
@@ -473,83 +480,60 @@ export const tracks: Track[] = [
     duration: 354
   },
   {
-    id: "c-c-catch-good-guys-only-win-in-movies",
-    file: "music/c-c-catch-good-guys-only-win-in-movies.mp3",
-    artist: "C.C.Catch",
-    title: "Good Guys Only Win In Movies",
-    duration: 342
-  },
-  {
-    id: "c-c-catch-heaven-and-hell",
-    file: "music/c-c-catch-heaven-and-hell.mp3",
-    artist: "C.C.Catch",
-    title: "Heaven And Hell",
-    duration: 222
-  },
-  {
     id: "c-c-catch-like-a-hurricane",
     file: "music/c-c-catch-like-a-hurricane.mp3",
-    artist: "C.C.Catch",
+    artist: "C.C. Catch",
     title: "Like A Hurricane",
     duration: 194
   },
   {
     id: "c-c-catch-midnight-gambler",
     file: "music/c-c-catch-midnight-gambler.mp3",
-    artist: "C.C.Catch",
+    artist: "C.C. Catch",
     title: "Midnight Gambler",
     duration: 261
   },
   {
+    id: "c-c-catch-one-night-enough-ext-vrs",
+    file: "music/c-c-catch-one-night-enough-ext-vrs.mp3",
+    artist: "C.C. Catch",
+    title: "One Night's Not Enough",
+    duration: 313
+  },
+  {
     id: "c-c-catch-strangers-by-night",
     file: "music/c-c-catch-strangers-by-night.mp3",
-    artist: "C.C.Catch",
+    artist: "C.C. Catch",
     title: "Strangers By Night",
     duration: 342
   },
   {
     id: "c-c-catch-tears-won-t-wash-away",
     file: "music/c-c-catch-tears-won-t-wash-away.mp3",
-    artist: "C.C.Catch",
+    artist: "C.C. Catch",
     title: "Tears Won't Wash Away",
     duration: 260
   },
   {
     id: "c-c-catch-you-can-t-run-away-from-it",
     file: "music/c-c-catch-you-can-t-run-away-from-it.mp3",
-    artist: "C.C.Catch",
+    artist: "C.C. Catch",
     title: "You Can't Run Away From It",
     duration: 193
   },
   {
-    id: "c-c-catch-cause-you-are-young",
-    file: "music/c-c-catch-cause-you-are-young.mp3",
-    artist: "C.C.CATCH",
-    title: "Cause you are young",
-    duration: 282
-  },
-  {
     id: "captain-hollywood-more-mo",
     file: "music/captain-hollywood-more-mo.mp3",
-    artist: "Captain Hollywood",
-    title: "More & mo",
+    artist: "Captain Hollywood Project",
+    title: "More and More",
     duration: 251
   },
   {
     id: "captain-jack-dream-a-dream",
     file: "music/captain-jack-dream-a-dream.mp3",
     artist: "Captain Jack",
-    title: "Dream a dream",
+    title: "Dream a Dream",
     duration: 216
-  },
-  {
-    id: "car-man-proschay-london",
-    file: "music/car-man-proschay-london.mp3",
-    artist: "Car Man",
-    title: "Прощай, Лондон",
-    album: "Вокруг света",
-    year: 1991,
-    duration: 331
   },
   {
     id: "car-man-parizh",
@@ -561,51 +545,53 @@ export const tracks: Track[] = [
     duration: 292
   },
   {
-    id: "ce-mc-it-s-a-rainy-day",
-    file: "music/ce-mc-it-s-a-rainy-day.mp3",
-    artist: "Ce MC",
-    title: "It's a rainy day",
-    duration: 250
+    id: "car-man-proschay-london",
+    file: "music/car-man-proschay-london.mp3",
+    artist: "Car-Man",
+    title: "Прощай, Лондон",
+    album: "Вокруг света",
+    year: 1991,
+    duration: 331
   },
   {
     id: "culture-beat-crying-in-the",
     file: "music/culture-beat-crying-in-the.mp3",
-    artist: "Culture beat",
-    title: "Crying in the",
+    artist: "Culture Beat",
+    title: "Crying in the Rain",
     duration: 336
   },
   {
     id: "culture-beat-mr-vain",
     file: "music/culture-beat-mr-vain.mp3",
-    artist: "Culture beat",
-    title: "Mr.Vain",
+    artist: "Culture Beat",
+    title: "Mr. Vain",
     duration: 255
   },
   {
     id: "desireless-voyage",
     file: "music/desireless-voyage.mp3",
-    artist: "Dеsireless",
+    artist: "Desireless",
     title: "Voyage",
     duration: 362
   },
   {
     id: "dj-bobo-love-is-all-around",
     file: "music/dj-bobo-love-is-all-around.mp3",
-    artist: "Dj Bobo",
-    title: "Love is all around",
+    artist: "DJ BoBo",
+    title: "Love Is All Around",
     duration: 329
   },
   {
     id: "dr-alban-it-s-my-life",
     file: "music/dr-alban-it-s-my-life.mp3",
-    artist: "Dr.Alban",
-    title: "It's my life",
+    artist: "Dr. Alban",
+    title: "It's My Life",
     duration: 274
   },
   {
     id: "dr-alban-reggae-gone-ragga",
     file: "music/dr-alban-reggae-gone-ragga.mp3",
-    artist: "Dr.Alban",
+    artist: "Dr. Alban",
     title: "Reggae Gone Ragga",
     album: "The Best Hits Of 90’s",
     duration: 242
@@ -625,24 +611,31 @@ export const tracks: Track[] = [
     duration: 274
   },
   {
-    id: "e-type-set-the-world-on-fire",
-    file: "music/e-type-set-the-world-on-fire.mp3",
-    artist: "E-type",
-    title: "Set the world on fire",
-    duration: 224
+    id: "erotic-max-don-t-have-sex-white-your",
+    file: "music/erotic-max-don-t-have-sex-white-your.mp3",
+    artist: "E-Rotic",
+    title: "Max Don't Have Sex with Your Ex",
+    duration: 210
   },
   {
     id: "e-type-russian-lullaby",
     file: "music/e-type-russian-lullaby.mp3",
     artist: "E-Type",
-    title: "Russian lullaby",
+    title: "Russian Lullaby",
     duration: 191
+  },
+  {
+    id: "e-type-set-the-world-on-fire",
+    file: "music/e-type-set-the-world-on-fire.mp3",
+    artist: "E-Type",
+    title: "Set the World on Fire",
+    duration: 224
   },
   {
     id: "eddy-huntington-physical-attraction",
     file: "music/eddy-huntington-physical-attraction.mp3",
     artist: "Eddy Huntington",
-    title: "Physical attraction",
+    title: "Physical Attraction",
     duration: 255
   },
   {
@@ -651,13 +644,6 @@ export const tracks: Track[] = [
     artist: "Eddy Huntington",
     title: "U.S.S.R.",
     duration: 351
-  },
-  {
-    id: "erotic-max-don-t-have-sex-white-your",
-    file: "music/erotic-max-don-t-have-sex-white-your.mp3",
-    artist: "Erotic",
-    title: "Max don't have sex white your",
-    duration: 210
   },
   {
     id: "eurythmics-sweet-dreams",
@@ -678,21 +664,14 @@ export const tracks: Track[] = [
     id: "fancy-flames-of-love-2",
     file: "music/fancy-flames-of-love-2.mp3",
     artist: "Fancy",
-    title: "Flames of love",
+    title: "Flames of Love",
     duration: 232
-  },
-  {
-    id: "fancy-flames-of-love",
-    file: "music/fancy-flames-of-love.mp3",
-    artist: "Fancy",
-    title: "Flames Of Love",
-    duration: 200
   },
   {
     id: "fun-factory-close-to-you",
     file: "music/fun-factory-close-to-you.mp3",
     artist: "Fun Factory",
-    title: "Close to you",
+    title: "Close to You",
     duration: 276
   },
   {
@@ -706,28 +685,28 @@ export const tracks: Track[] = [
     id: "fun-fun-happy-station",
     file: "music/fun-fun-happy-station.mp3",
     artist: "Fun Fun",
-    title: "Happy station",
+    title: "Happy Station",
     duration: 353
   },
   {
     id: "gazevo-lunatic",
     file: "music/gazevo-lunatic.mp3",
-    artist: "Gazevo",
+    artist: "Gazebo",
     title: "Lunatic",
     duration: 236
   },
   {
     id: "gina-t-fantasy-boy",
     file: "music/gina-t-fantasy-boy.mp3",
-    artist: "Gina T",
-    title: "Fantasy boy",
+    artist: "Gina T.",
+    title: "Fantasy Boy",
     duration: 417
   },
   {
     id: "gina-t-tokyo-by-nighty",
     file: "music/gina-t-tokyo-by-nighty.mp3",
-    artist: "Gina T",
-    title: "Tokyo by nighty",
+    artist: "Gina T.",
+    title: "Tokyo by Night",
     duration: 221
   },
   {
@@ -741,14 +720,14 @@ export const tracks: Track[] = [
     id: "haddaway-what-is-love",
     file: "music/haddaway-what-is-love.mp3",
     artist: "Haddaway",
-    title: "What is love",
+    title: "What Is Love",
     duration: 247
   },
   {
     id: "heath-hunter-walking-on-clouds",
     file: "music/heath-hunter-walking-on-clouds.mp3",
     artist: "Heath Hunter",
-    title: "Walking on clouds",
+    title: "Walking on Clouds",
     duration: 326
   },
   {
@@ -759,10 +738,17 @@ export const tracks: Track[] = [
     duration: 214
   },
   {
+    id: "ce-mc-it-s-a-rainy-day",
+    file: "music/ce-mc-it-s-a-rainy-day.mp3",
+    artist: "Ice MC",
+    title: "It's a Rainy Day",
+    duration: 250
+  },
+  {
     id: "jam-7-spoon-right-in-the-night",
     file: "music/jam-7-spoon-right-in-the-night.mp3",
-    artist: "Jam 7 Spoon",
-    title: "Right in the night",
+    artist: "Jam & Spoon",
+    title: "Right in the Night",
     duration: 227
   },
   {
@@ -771,13 +757,6 @@ export const tracks: Track[] = [
     artist: "Jason Donovan",
     title: "Sealed With A Kiss",
     duration: 147
-  },
-  {
-    id: "joy-touch-by-touch-2",
-    file: "music/joy-touch-by-touch-2.mp3",
-    artist: "Joy",
-    title: "Touch by touch",
-    duration: 222
   },
   {
     id: "joy-touch-by-touch",
@@ -794,11 +773,11 @@ export const tracks: Track[] = [
     duration: 247
   },
   {
-    id: "joy-valery",
-    file: "music/joy-valery.mp3",
-    artist: "Joy",
-    title: "Valery",
-    duration: 248
+    id: "kb-caps-catch-me-now-in-falling",
+    file: "music/kb-caps-catch-me-now-in-falling.mp3",
+    artist: "K.B. Caps",
+    title: "Catch Me Now I'm Falling",
+    duration: 388
   },
   {
     id: "kaoma-lambada",
@@ -808,46 +787,39 @@ export const tracks: Track[] = [
     duration: 207
   },
   {
-    id: "kb-caps-catch-me-now-in-falling",
-    file: "music/kb-caps-catch-me-now-in-falling.mp3",
-    artist: "KB Caps",
-    title: "Catch Me Now In Falling",
-    duration: 388
-  },
-  {
     id: "ken-lazio-glasse-man",
     file: "music/ken-lazio-glasse-man.mp3",
-    artist: "Ken Lazio",
-    title: "Glasse man",
+    artist: "Ken Laszlo",
+    title: "Glasses Man",
     duration: 254
   },
   {
     id: "key-west-sorry-sorry-sorry",
     file: "music/key-west-sorry-sorry-sorry.mp3",
     artist: "Key West",
-    title: "Sorry sorry sorry",
+    title: "Sorry, Sorry, Sorry",
     duration: 208
   },
   {
     id: "krec-pod-stuk-koles-ft-sad-nevskiy-bit",
     file: "music/krec-pod-stuk-koles-ft-sad-nevskiy-bit.mp3",
     artist: "Krec",
-    title: "Под Стук Колес Ft Sad (Невский Бит)",
+    title: "Под стук колёс (feat. Sad)",
     year: 2004,
     duration: 275
   },
   {
     id: "la-bouche-be-my-love",
     file: "music/la-bouche-be-my-love.mp3",
-    artist: "La bouche",
-    title: "Be my love",
+    artist: "La Bouche",
+    title: "Be My Lover",
     duration: 241
   },
   {
     id: "la-bouche-sweet-dreams",
     file: "music/la-bouche-sweet-dreams.mp3",
-    artist: "La bouche",
-    title: "Sweet dreams",
+    artist: "La Bouche",
+    title: "Sweet Dreams",
     duration: 222
   },
   {
@@ -861,7 +833,7 @@ export const tracks: Track[] = [
     id: "laura-branigan-self-control",
     file: "music/laura-branigan-self-control.mp3",
     artist: "Laura Branigan",
-    title: "Self control",
+    title: "Self Control",
     duration: 245
   },
   {
@@ -874,79 +846,72 @@ export const tracks: Track[] = [
   {
     id: "linda-jo-rizzo-heartflash",
     file: "music/linda-jo-rizzo-heartflash.mp3",
-    artist: "Linda jo Rizzo",
+    artist: "Linda Jo Rizzo",
     title: "Heartflash",
     duration: 359
   },
   {
-    id: "lion-ross-say-you-ll-never-disco-mix",
-    file: "music/lion-ross-say-you-ll-never-disco-mix.mp3",
-    artist: "Lion Ross",
-    title: "Say You'll Never (Disco mix)",
-    duration: 394
-  },
-  {
     id: "london-beat-i-ve-been",
     file: "music/london-beat-i-ve-been.mp3",
-    artist: "London Beat",
-    title: "I've Been..",
+    artist: "Londonbeat",
+    title: "I've Been Thinking About You",
     duration: 220
   },
   {
     id: "masterboy-feel-of-the-night",
     file: "music/masterboy-feel-of-the-night.mp3",
     artist: "Masterboy",
-    title: "Feel of the night",
+    title: "Feel the Heat of the Night",
     duration: 198
   },
   {
     id: "masterboy-generation-of-love",
     file: "music/masterboy-generation-of-love.mp3",
     artist: "Masterboy",
-    title: "Generation of love",
+    title: "Generation of Love",
     duration: 220
   },
   {
     id: "mauro-buona-sera-ciao",
     file: "music/mauro-buona-sera-ciao.mp3",
     artist: "Mauro",
-    title: "Buona sera ciao",
+    title: "Buona Sera — Ciao Ciao",
     duration: 230
   },
   {
     id: "maxx-get-a-way",
     file: "music/maxx-get-a-way.mp3",
     artist: "Maxx",
-    title: "Get a way",
+    title: "Get-A-Way",
     duration: 225
   },
   {
     id: "me-my-dub-i-dub",
     file: "music/me-my-dub-i-dub.mp3",
-    artist: "Me & my",
-    title: "Dub i dub",
+    artist: "Me & My",
+    title: "Dub-I-Dub",
     duration: 201
   },
   {
     id: "mike-mareen-agent-of-libert",
     file: "music/mike-mareen-agent-of-libert.mp3",
     artist: "Mike Mareen",
-    title: "Agent of libert",
+    title: "Agent of Liberty",
     duration: 263
   },
   {
     id: "mike-mareen-let-s-start-now",
     file: "music/mike-mareen-let-s-start-now.mp3",
     artist: "Mike Mareen",
-    title: "Let's start now",
+    title: "Let's Start Now",
     duration: 445
   },
   {
-    id: "modern-talking-brother-lovie",
-    file: "music/modern-talking-brother-lovie.mp3",
-    artist: "Modern talking",
-    title: "Brother lovie",
-    duration: 215
+    id: "modo-1-2-polizey",
+    file: "music/modo-1-2-polizey.mp3",
+    artist: "Mo-Do",
+    title: "Eins, Zwei, Polizei",
+    duration: 217
   },
   {
     id: "modern-talking-brother-louie",
@@ -959,7 +924,7 @@ export const tracks: Track[] = [
     id: "modern-talking-chery-chery-lady",
     file: "music/modern-talking-chery-chery-lady.mp3",
     artist: "Modern Talking",
-    title: "Chery Chery Lady",
+    title: "Cheri, Cheri Lady",
     duration: 224
   },
   {
@@ -994,15 +959,8 @@ export const tracks: Track[] = [
     id: "modern-talking-you-re-my-heart-you-re-my-sou",
     file: "music/modern-talking-you-re-my-heart-you-re-my-sou.mp3",
     artist: "Modern Talking",
-    title: "You're My Heart,You're My Sou",
+    title: "You're My Heart, You're My Soul",
     duration: 331
-  },
-  {
-    id: "modo-1-2-polizey",
-    file: "music/modo-1-2-polizey.mp3",
-    artist: "Modo",
-    title: "1,2 polizey",
-    duration: 217
   },
   {
     id: "monte-kristo-lady-valentine",
@@ -1014,7 +972,7 @@ export const tracks: Track[] = [
   {
     id: "mr-maloy-budu-pogibat-1992",
     file: "music/mr-maloy-budu-pogibat-1992.mp3",
-    artist: "Mr Maloy",
+    artist: "Mr. Maloy",
     title: "Budu Pogibat 1992",
     album: "Maloy-Best",
     duration: 134
@@ -1022,7 +980,7 @@ export const tracks: Track[] = [
   {
     id: "mr-maloy-pifpaf-1994",
     file: "music/mr-maloy-pifpaf-1994.mp3",
-    artist: "Mr Maloy",
+    artist: "Mr. Maloy",
     title: "Pifpaf 1994",
     album: "Maloy-Best",
     duration: 192
@@ -1030,29 +988,29 @@ export const tracks: Track[] = [
   {
     id: "mr-president-coco-jambo",
     file: "music/mr-president-coco-jambo.mp3",
-    artist: "Mr.President",
-    title: "Coco jambo",
+    artist: "Mr. President",
+    title: "Coco Jamboo",
     duration: 219
   },
   {
     id: "mr-zivago-little-russian",
     file: "music/mr-zivago-little-russian.mp3",
-    artist: "Mr.Zivago",
-    title: "Little russian",
+    artist: "Mr. Zivago",
+    title: "Little Russian",
     duration: 280
   },
   {
     id: "no-mercy-plase-don-t-go",
     file: "music/no-mercy-plase-don-t-go.mp3",
-    artist: "No mercy",
-    title: "Plase don't go",
+    artist: "No Mercy",
+    title: "Please Don't Go",
     duration: 242
   },
   {
     id: "o-k-o-k",
     file: "music/o-k-o-k.mp3",
     artist: "O'K",
-    title: "O'k",
+    title: "Okay!",
     duration: 219
   },
   {
@@ -1080,21 +1038,21 @@ export const tracks: Track[] = [
     id: "pam-n-pat-to-be-superman",
     file: "music/pam-n-pat-to-be-superman.mp3",
     artist: "Pam'n'Pat",
-    title: "To be superman",
+    title: "To Be Superman",
     duration: 263
   },
   {
     id: "pandera-summer-feeling",
     file: "music/pandera-summer-feeling.mp3",
     artist: "Pandera",
-    title: "Summer feeling",
+    title: "Summer Feeling",
     duration: 239
   },
   {
     id: "patty-ryan-you-re-my-love",
     file: "music/patty-ryan-you-re-my-love.mp3",
     artist: "Patty Ryan",
-    title: "You're my love",
+    title: "You're My Love, You're My Life",
     duration: 243
   },
   {
@@ -1112,39 +1070,25 @@ export const tracks: Track[] = [
     duration: 214
   },
   {
-    id: "radiorama-yeti-2",
-    file: "music/radiorama-yeti-2.mp3",
-    artist: "Radiorama",
-    title: "Yeti",
-    duration: 346
-  },
-  {
     id: "rednex-cotton-eye-joe",
     file: "music/rednex-cotton-eye-joe.mp3",
     artist: "Rednex",
-    title: "Cotton-Eye-Joe",
+    title: "Cotton Eye Joe",
     duration: 190
   },
   {
     id: "roger-meno-what-my-heart-wanna-say",
     file: "music/roger-meno-what-my-heart-wanna-say.mp3",
     artist: "Roger Meno",
-    title: "What my heart wanna say",
+    title: "What My Heart Wanna Say",
     duration: 227
   },
   {
     id: "rose-magic-carlion",
     file: "music/rose-magic-carlion.mp3",
     artist: "Rose",
-    title: "Magic carlion",
+    title: "Magic Carillon",
     duration: 335
-  },
-  {
-    id: "sabrina-boys",
-    file: "music/sabrina-boys.mp3",
-    artist: "Sabrina",
-    title: "Boys",
-    duration: 186
   },
   {
     id: "sabrina-boys-2",
@@ -1156,7 +1100,7 @@ export const tracks: Track[] = [
   {
     id: "samanta-fox-touch-me",
     file: "music/samanta-fox-touch-me.mp3",
-    artist: "Samanta Fox",
+    artist: "Samantha Fox",
     title: "Touch Me",
     duration: 220
   },
@@ -1165,13 +1109,6 @@ export const tracks: Track[] = [
     file: "music/samira-it-was-him.mp3",
     artist: "Samira",
     title: "It Was Him",
-    duration: 223
-  },
-  {
-    id: "sandra-around-my-heart-2",
-    file: "music/sandra-around-my-heart-2.mp3",
-    artist: "Sandra",
-    title: "Around my heart",
     duration: 223
   },
   {
@@ -1185,7 +1122,7 @@ export const tracks: Track[] = [
     id: "saphir-shot-in-the-night",
     file: "music/saphir-shot-in-the-night.mp3",
     artist: "Saphir",
-    title: "Shot in the night",
+    title: "Shot in the Night",
     duration: 263
   },
   {
@@ -1199,7 +1136,7 @@ export const tracks: Track[] = [
     id: "savage-only-you",
     file: "music/savage-only-you.mp3",
     artist: "Savage",
-    title: "Only you",
+    title: "Only You",
     duration: 220
   },
   {
@@ -1224,25 +1161,11 @@ export const tracks: Track[] = [
     duration: 369
   },
   {
-    id: "silent-circle-touch-in-the-night-2",
-    file: "music/silent-circle-touch-in-the-night-2.mp3",
-    artist: "Silent CIrcle",
-    title: "Touch in the night",
-    duration: 318
-  },
-  {
     id: "sin-with-sebastian-shut-up",
     file: "music/sin-with-sebastian-shut-up.mp3",
     artist: "Sin With Sebastian",
     title: "Shut Up",
     duration: 220
-  },
-  {
-    id: "snap-the-power",
-    file: "music/snap-the-power.mp3",
-    artist: "Snap",
-    title: "The power",
-    duration: 228
   },
   {
     id: "snap-the-power-2",
@@ -1256,7 +1179,7 @@ export const tracks: Track[] = [
     id: "solid-base-this-is-how-we-do-it",
     file: "music/solid-base-this-is-how-we-do-it.mp3",
     artist: "Solid Base",
-    title: "This is how we do it",
+    title: "This Is How We Do It",
     duration: 264
   },
   {
@@ -1281,13 +1204,6 @@ export const tracks: Track[] = [
     duration: 219
   },
   {
-    id: "unlimeted-no-limits",
-    file: "music/unlimeted-no-limits.mp3",
-    artist: "unlimeted",
-    title: "No limits",
-    duration: 211
-  },
-  {
     id: "vengaboys-kiss",
     file: "music/vengaboys-kiss.mp3",
     artist: "Vengaboys",
@@ -1297,8 +1213,8 @@ export const tracks: Track[] = [
   {
     id: "yaki-da-i-saw-you-dancing",
     file: "music/yaki-da-i-saw-you-dancing.mp3",
-    artist: "Yaki-da",
-    title: "I saw you dancing",
+    artist: "Yaki-Da",
+    title: "I Saw You Dancing",
     duration: 165
   }
 ];

@@ -120,7 +120,7 @@ function Spine({ slot }: { slot: Slot }) {
     >
       <span className="spine__body">
         {film.poster ? (
-          <img className="spine__poster" src={asset(film.poster)} alt="" loading="lazy" decoding="async" />
+          <img className="spine__poster" src={asset(film.poster)} alt="" width={400} height={600} loading="lazy" decoding="async" />
         ) : (
           <span className="spine__poster spine__poster--none" />
         )}

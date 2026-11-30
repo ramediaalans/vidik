@@ -529,6 +529,19 @@ button {
   filter: brightness(1.08) saturate(1.05);
 }
 
+.card__media--pc {
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 50% 42%, #0e6f72 0%, #07383b 70%, #051e22 100%);
+}
+.card__media--pc img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.55));
+}
+
 .card__year {
   position: absolute;
   top: 10px;

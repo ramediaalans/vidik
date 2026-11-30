@@ -5,6 +5,7 @@ import { MixTape, useMix } from '../v2/MixTape';
 import { Boombox } from '../v2/Boombox';
 import { usePlayer } from '../media/playerContext';
 import { tracks } from '../data/tracks';
+import { formatHours, plural } from '../v2/plural';
 
 function time(seconds: number): string {
   if (!seconds) return '--:--';
@@ -40,7 +41,7 @@ export function MusicPage() {
   }, [artist, query]);
 
   const total = tracks.reduce((sum, t) => sum + t.duration, 0);
-  const hours = Math.round(total / 360) / 10;
+  const hoursLabel = formatHours(total);
   const shuffle = () => play(Math.floor(Math.random() * tracks.length));
 
   return (
@@ -69,7 +70,7 @@ export function MusicPage() {
         <SectionHeader
           index="Кассетник"
           title="Вся полка"
-          note={`${tracks.length} песен, ${hours} часа звука. Музыка не останавливается, когда уходишь в другой раздел.`}
+          note={`${tracks.length} ${plural(tracks.length, 'песня', 'песни', 'песен')}, ${hoursLabel} звука. Музыка не останавливается, когда уходишь в другой раздел.`}
         />
 
         <div className="row" style={{ marginBottom: 16 }}>

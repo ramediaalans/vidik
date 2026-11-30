@@ -4,6 +4,7 @@ import { SectionHeader } from '../components/core';
 import { PageHero } from '../v2/PageHero';
 import { SalonShelf } from '../v2/SalonShelf';
 import { salon } from '../data/films';
+import { plural } from '../v2/plural';
 
 const SORTS = [
   { id: 'title', label: 'По алфавиту' },
@@ -62,8 +63,8 @@ export function SalonPage() {
         image="/images/v2/ch-salon.webp"
         alt="Уютный видеосалон: кресла, телевизор с видеомагнитофоном, полки кассет и тёплая лампа"
         facts={[
-          { v: salon.length, l: 'кассет на полке' },
-          { v: genres.length - 1, l: 'жанров' }
+          { v: salon.length, l: `${plural(salon.length, 'кассета', 'кассеты', 'кассет')} на полке` },
+          { v: genres.length - 1, l: plural(genres.length - 1, 'жанр', 'жанра', 'жанров') }
         ]}
       />
 

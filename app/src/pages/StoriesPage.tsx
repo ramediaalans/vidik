@@ -30,7 +30,7 @@ export function StoriesPage() {
           {stories.map((s) => (
             <button className="card nb-card" key={s.id} onClick={() => setActive(s)}>
               <div className="card__media">
-                <img src={asset(s.image)} alt={s.alt} loading="lazy" />
+                <img src={asset(s.image)} alt={s.alt} width={1200} height={900} loading="lazy" decoding="async" />
               </div>
               <div className="card__body">
                 <span className="nb-card__when">{s.when}</span>

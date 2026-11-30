@@ -9,6 +9,7 @@ const PAPER_DAY_START_MIN = 6 * 60;
 const NIGHT_END_MIN = 3 * 60; // после 03:00 — настроечная таблица, в газете её нет
 const TICK_MS = 30_000;
 const DAYS_SHOWN = 3;
+const ERA_YEAR = 1999; // совпадает со штампом видеокамеры в шапке (camDate)
 
 const WEEKDAYS = ['Воскресенье', 'Понедельник', 'Вторник', 'Среда', 'Четверг', 'Пятница', 'Суббота'];
 const WEEKDAYS_SHORT = ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'];
@@ -57,7 +58,7 @@ export function TvNewspaper() {
     <article className="paper" aria-label="Программа телевидения">
       <header className="paper__masthead">
         <h2 className="paper__title">Программа телевидения</h2>
-        <p className="paper__issue">№ {issue} <span aria-hidden="true">●</span> {day.day} {MONTHS[day.month]} {day.year} года</p>
+        <p className="paper__issue">№ {issue} <span aria-hidden="true">●</span> {day.day} {MONTHS[day.month]} {ERA_YEAR} года</p>
       </header>
       <div className="paper__rule" aria-hidden="true" />
 

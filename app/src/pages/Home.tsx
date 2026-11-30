@@ -9,6 +9,7 @@ import { romCart } from '../data/rom-carts';
 import { MORE, ROOMS, type Room } from '../v2/rooms';
 import { Arrow } from '../v2/PageHero';
 import { SplitChars, camDate, reducedMotion, useTapeCounter } from '../v2/fx';
+import { plural } from '../v2/plural';
 const HomeOnAir = lazy(() => import('../v2/HomeOnAir'));
 
 
@@ -123,19 +124,19 @@ export function Home() {
 
   const facts: Record<string, { v: ReactNode; l: string }[]> = {
     disney: [
-      { v: disney.length, l: 'мультсериалов' },
-      { v: episodes, l: 'серий целиком' }
+      { v: disney.length, l: plural(disney.length, 'мультсериал', 'мультсериала', 'мультсериалов') },
+      { v: episodes, l: `${plural(episodes, 'серия', 'серии', 'серий')} целиком` }
     ],
     games: [
-      { v: roms.length, l: 'картриджей' },
-      { v: platforms, l: 'приставки' }
+      { v: roms.length, l: plural(roms.length, 'картридж', 'картриджа', 'картриджей') },
+      { v: platforms, l: plural(platforms, 'приставка', 'приставки', 'приставок') }
     ],
     pc: [
-      { v: pcCount ?? '—', l: 'игр на рабочем столе' },
+      { v: pcCount ?? '—', l: `${pcCount ? plural(pcCount, 'игра', 'игры', 'игр') : 'игр'} на рабочем столе` },
       { v: '98', l: 'Windows, как тогда' }
     ],
     salon: [
-      { v: salon.length, l: 'кассет на полке' },
+      { v: salon.length, l: `${plural(salon.length, 'кассета', 'кассеты', 'кассет')} на полке` },
       { v: years, l: 'годы выпуска' }
     ]
   };
@@ -164,7 +165,7 @@ export function Home() {
           Час <em>до закрытия</em>
         </>
       ),
-      lead: 'Doom, Half-Life, CS 1.6, Quake III и Diablo. Админ уже косится на часы, а у тебя ещё раунд на de_dust. Полный экран — клавиша F.',
+      lead: 'Doom, Half-Life, CS 1.6, Quake III, Diablo, Fallout и Heroes III. Админ уже косится на часы, а у тебя ещё раунд на de_dust. Полный экран в игре — Alt+Enter.',
       cta: 'Сесть за свободный',
       note: 'Только для компьютера с клавиатурой и мышью'
     },
@@ -296,7 +297,7 @@ export function Home() {
               <article key={room.id} className={`chapter chapter--${room.id}`} aria-labelledby={`ch-${room.id}`}>
                 <div className="chapter__frame">
                   <div className="chapter__media">
-                    <img src={asset(room.image)} alt={room.alt} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+                    <img src={asset(room.image)} alt={room.alt} width={1672} height={941} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
                   </div>
                   <div className="chapter__shade" aria-hidden="true" />
                   <div className="chapter__time" aria-hidden="true">
@@ -363,7 +364,7 @@ export function Home() {
           <ShelfRow label="Видеосалон" speed={90}>
             {posters.map((f) => (
               <Link key={f.slug} className="wcard wcard--poster" to={`/videosalon/${f.slug}`}>
-                <img src={asset(f.poster!)} alt={`Постер: ${f.title}`} loading="lazy" decoding="async" />
+                <img src={asset(f.poster!)} alt={`Постер: ${f.title}`} width={400} height={600} loading="lazy" decoding="async" />
                 <span className="wcard__cap">
                   {f.title} <i>{f.year}</i>
                 </span>
@@ -373,7 +374,7 @@ export function Home() {
           <ShelfRow label="Картриджи" speed={110} reverse>
             {carts.map((r) => (
               <Link key={r.id} className="wcard wcard--cart" to={`/igry/${r.id}`}>
-                <img src={asset(romCart[r.id])} alt={`Картридж: ${r.title}`} loading="lazy" decoding="async" />
+                <img src={asset(romCart[r.id])} alt={`Картридж: ${r.title}`} width={640} height={380} loading="lazy" decoding="async" />
                 <span className="wcard__cap">
                   {r.title} <i>{r.platform}</i>
                 </span>
@@ -383,7 +384,7 @@ export function Home() {
           <ShelfRow label="Дисней-клуб" speed={95}>
             {toons.map((f) => (
               <Link key={f.slug} className="wcard wcard--poster" to={`/multklub/${f.slug}`}>
-                <img src={asset(f.poster!)} alt={`Постер: ${f.title}`} loading="lazy" decoding="async" />
+                <img src={asset(f.poster!)} alt={`Постер: ${f.title}`} width={400} height={600} loading="lazy" decoding="async" />
                 <span className="wcard__cap">
                   {f.title} <i>{f.year}</i>
                 </span>
@@ -416,7 +417,7 @@ export function Home() {
                   <span className="more__label">{m.label}</span>
                   <span className="more__note">{m.note}</span>
                   <span className="more__thumb" aria-hidden="true">
-                    <img src={asset(m.image)} alt="" loading="lazy" decoding="async" />
+                    <img src={asset(m.image)} alt="" width={1600} height={900} loading="lazy" decoding="async" />
                   </span>
                   <span className="more__arrow" aria-hidden="true">
                     →
@@ -428,7 +429,7 @@ export function Home() {
         </div>
         <div ref={previewRef} className={`more__preview${moreImg ? ' is-on' : ''}`} aria-hidden="true">
           {MORE.map((m) => (
-            <img key={m.image} src={asset(m.image)} alt="" className={moreImg === m.image ? 'is-on' : ''} loading="lazy" />
+            <img key={m.image} src={asset(m.image)} alt="" width={1600} height={900} className={moreImg === m.image ? 'is-on' : ''} loading="lazy" />
           ))}
         </div>
       </section>

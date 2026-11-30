@@ -298,23 +298,40 @@ export function RetroDesktop() {
 
       {frame(
         'dialup',
-        <div className="w98-body w98-dial">
-          <div className="w98-row"><label>Имя пользователя:</label><input className="w98-field" defaultValue="vasya_98" readOnly /></div>
-          <div className="w98-row"><label>Пароль:</label><input className="w98-field" type="password" defaultValue="carta2001" readOnly /></div>
-          <div className="w98-row"><label>Номер:</label><input className="w98-field" defaultValue="240-16-98" readOnly /></div>
-          <label className="w98-check"><input type="checkbox" checked={sound} onChange={(e) => setSound(e.target.checked)} /> Звук модема</label>
+        <form
+          className="w98-body w98-dial"
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (net === 'off') dial();
+          }}
+        >
+          <div className="w98-row">
+            <label htmlFor="w98-dial-user">Имя пользователя:</label>
+            <input id="w98-dial-user" name="username" autoComplete="username" className="w98-field" defaultValue="vasya_98" readOnly />
+          </div>
+          <div className="w98-row">
+            <label htmlFor="w98-dial-pass">Пароль:</label>
+            <input id="w98-dial-pass" name="password" type="password" autoComplete="current-password" className="w98-field" defaultValue="carta2001" readOnly />
+          </div>
+          <div className="w98-row">
+            <label htmlFor="w98-dial-phone">Номер:</label>
+            <input id="w98-dial-phone" name="phone" autoComplete="tel" className="w98-field" defaultValue="240-16-98" readOnly />
+          </div>
+          <label className="w98-check" htmlFor="w98-dial-sound">
+            <input id="w98-dial-sound" name="sound" type="checkbox" checked={sound} onChange={(e) => setSound(e.target.checked)} /> Звук модема
+          </label>
           <div className="w98-status" role="status">
             {net === 'dialing' ? STEPS[step] : net === 'on' ? 'Подключено на скорости 33 600 бит/с' : 'Линия свободна. Трубку никто не снял.'}
           </div>
           <div className="w98-actions">
             {net === 'off' ? (
-              <button className="w98-btn w98-btn--def" onClick={dial}>Подключить</button>
+              <button type="submit" className="w98-btn w98-btn--def">Подключить</button>
             ) : (
-              <button className="w98-btn" onClick={hangUp}>{net === 'on' ? 'Отключить' : 'Отмена'}</button>
+              <button type="button" className="w98-btn" onClick={hangUp}>{net === 'on' ? 'Отключить' : 'Отмена'}</button>
             )}
-            <button className="w98-btn" onClick={() => close('dialup')}>Закрыть</button>
+            <button type="button" className="w98-btn" onClick={() => close('dialup')}>Закрыть</button>
           </div>
-        </div>,
+        </form>,
         'w98-win--dial'
       )}
 

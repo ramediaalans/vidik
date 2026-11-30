@@ -5,6 +5,7 @@ import { asset } from '../media/asset';
 import { roms, romPlatforms } from '../data/roms';
 import { romArt, romArtNoText } from '../data/rom-art';
 import { romCart } from '../data/rom-carts';
+import { plural } from '../v2/plural';
 
 export function CartridgeShelf() {
   const [platform, setPlatform] = useState('Все');
@@ -31,7 +32,7 @@ export function CartridgeShelf() {
       <SectionHeader
         index="Играет в браузере"
         title="Полка с картриджами"
-        note={`${roms.length} игр запускаются прямо здесь, без установки. Играть можно вдвоём на одной клавиатуре.`}
+        note={`${roms.length} ${plural(roms.length, 'игра запускается', 'игры запускаются', 'игр запускаются')} прямо здесь, без установки. Играть можно вдвоём на одной клавиатуре.`}
       />
 
       <div className="row" style={{ marginBottom: 16 }}>
@@ -79,13 +80,13 @@ export function CartridgeShelf() {
           >
             {romCart[rom.id] ? (
               <span className="cart__pic">
-                <img src={asset(romCart[rom.id])} alt="" loading="lazy" decoding="async" />
+                <img src={asset(romCart[rom.id])} alt="" width={640} height={380} loading="lazy" decoding="async" />
               </span>
             ) : null}
             <span className="cart__label">
               <span className="cart__art">
                 {romArt[rom.id] ? (
-                  <img src={asset(romArt[rom.id])} alt="" loading="lazy" decoding="async" />
+                  <img src={asset(romArt[rom.id])} alt="" width={900} height={678} loading="lazy" decoding="async" />
                 ) : (
                   <span className="cart__artStub pixel">{rom.platform.split(' ')[0]}</span>
                 )}
