@@ -6,6 +6,7 @@ import { asset } from '../media/asset';
 import { disney, salon } from '../data/films';
 import { roms } from '../data/roms';
 import { romCart } from '../data/rom-carts';
+import { tracks } from '../data/tracks';
 import { MORE, ROOMS, type Room } from '../v2/rooms';
 import { Arrow } from '../v2/PageHero';
 import { SplitChars, camDate, reducedMotion, useTapeCounter } from '../v2/fx';
@@ -30,7 +31,9 @@ function RoomCta({ room, children }: { room: Room; children: ReactNode }) {
 export function Home() {
   const rootRef = useRef<HTMLDivElement>(null);
   const counter = useTapeCounter();
-  const [pcCount, setPcCount] = useState<number | null>(null);
+  const [pcCount, setPcCount] = useState<number>(18);
+  const trackCount = useMemo(() => tracks.filter((t) => Boolean(t.file)).length, []);
+  const totalCinema = salon.length + disney.length;
 
   const episodes = useMemo(
     () => disney.reduce((n, f) => n + (f.seasons ?? []).reduce((m, s) => m + s.episodes, 0), 0),
@@ -132,7 +135,7 @@ export function Home() {
       { v: platforms, l: plural(platforms, 'приставка', 'приставки', 'приставок') }
     ],
     pc: [
-      { v: pcCount ?? '—', l: `${pcCount ? plural(pcCount, 'игра', 'игры', 'игр') : 'игр'} на рабочем столе` },
+      { v: pcCount, l: `${plural(pcCount, 'игра', 'игры', 'игр')} на рабочем столе` },
       { v: '98', l: 'Windows, как тогда' }
     ],
     salon: [
@@ -148,7 +151,7 @@ export function Home() {
         </>
       ),
       lead: 'Тот самый воскресный блок, ради которого вставали раньше, чем в школу. Выбирай мультсериал — серии идут подряд, закладка помнит, где остановился.',
-      cta: 'Включить Дисней-клуб'
+      cta: 'Включить Мультклуб'
     },
     games: {
       title: (
@@ -165,9 +168,9 @@ export function Home() {
           Час <em>до закрытия</em>
         </>
       ),
-      lead: 'Doom, Half-Life, CS 1.6, Quake III, Diablo, Fallout и Heroes III. Админ уже косится на часы, а у тебя ещё раунд на de_dust. Полный экран в игре — Alt+Enter.',
+      lead: 'Heroes III, Fallout, Max Payne, StarCraft, Stronghold, C&C Generals, NFS Underground, Half-Life, CS 1.6, Diablo и Doom — 18 легенд запускаются прямо в браузере без установки, с сохранениями. Полный экран — Alt+Enter.',
       cta: 'Сесть за свободный',
-      note: 'Только для компьютера с клавиатурой и мышью'
+      note: 'Для компьютера с клавиатурой и мышью (Chrome / Edge)'
     },
     tv: {
       title: (
@@ -227,17 +230,29 @@ export function Home() {
             </span>
           </h1>
           <div className="vhero__row">
-            <p className="vhero__lead">
-              Телевизор на три кнопки, кассеты, подписанные шариковой ручкой, Денди, в которую дуют перед
-              включением, и компьютерный клуб через дорогу. Включается всё.
-            </p>
+            <div className="vhero__left">
+              <p className="vhero__lead">
+                Жёлтые картриджи для Денди и Сеги, компьютерный клуб через дорогу, телевизор на три кнопки
+                и кассеты, подписанные шариковой ручкой. Включается всё — прямо в браузере.
+              </p>
+              <p className="vhero__stats mono">
+                <span><b>{roms.length}</b> {plural(roms.length, 'картридж', 'картриджа', 'картриджей')}</span>
+                <span><b>{pcCount}</b> {plural(pcCount, 'ПК-игра', 'ПК-игры', 'ПК-игр')}</span>
+                <span><b>{totalCinema}</b> {plural(totalCinema, 'фильм и мультсериал', 'фильма и мультсериала', 'фильмов и мультсериалов')}</span>
+                <span><b>{trackCount}</b> {plural(trackCount, 'трек', 'трека', 'треков')}</span>
+                <span>без регистрации</span>
+              </p>
+            </div>
             <div className="vhero__actions">
-              <Link className="btn btn--primary btn--xl" to="/televizor">
-                Включить телевизор
+              <Link className="btn btn--primary btn--xl" to="/igry">
+                Играть в приставку
                 <Arrow />
               </Link>
-              <Link className="btn btn--ghost btn--xl" to="/videosalon">
-                Выбрать кассету
+              <a className="btn btn--ghost btn--xl" href="/pc/">
+                Компьютерный клуб
+              </a>
+              <Link className="btn btn--ghost btn--xl" to="/televizor">
+                Телевизор
               </Link>
             </div>
           </div>
@@ -381,7 +396,7 @@ export function Home() {
               </Link>
             ))}
           </ShelfRow>
-          <ShelfRow label="Дисней-клуб" speed={95}>
+          <ShelfRow label="Мультклуб" speed={95}>
             {toons.map((f) => (
               <Link key={f.slug} className="wcard wcard--poster" to={`/multklub/${f.slug}`}>
                 <img src={asset(f.poster!)} alt={`Постер: ${f.title}`} loading="lazy" decoding="async" />

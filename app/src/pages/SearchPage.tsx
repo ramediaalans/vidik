@@ -29,7 +29,7 @@ type Kind = 'all' | 'film' | 'cartoon' | 'game' | 'pc' | 'music' | 'story';
 const KINDS: { id: Kind; label: string }[] = [
   { id: 'all', label: 'Всё' },
   { id: 'film', label: 'Видеосалон' },
-  { id: 'cartoon', label: 'Дисней-клуб' },
+  { id: 'cartoon', label: 'Мультклуб' },
   { id: 'game', label: 'Приставка' },
   { id: 'pc', label: 'Компьютерный клуб' },
   { id: 'music', label: 'Кассетник' },
@@ -172,7 +172,7 @@ export function SearchPage() {
 
       {show('cartoon') ? (
         <div style={{ marginBottom: 48 }}>
-          <SectionHeader index="Дисней-клуб" title={`Мультфильмы · ${count('cartoon')}`} />
+          <SectionHeader index="Мультклуб" title={`Мультфильмы · ${count('cartoon')}`} />
           {filmGrid(res!.cartoon, '/multklub')}
           {more('cartoon')}
         </div>

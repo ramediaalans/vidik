@@ -19,7 +19,7 @@
   <div class="vhead__inner">
     <a href="/" class="vlogo" aria-label="ВИДИК — на главную"><span class="vlogo__rec" aria-hidden="true"></span><span class="vlogo__word">ВИДИК</span></a>
     <nav class="vnav" aria-label="Основное меню">
-      <a class="vnav__link" href="/multklub"><span class="vnav__time">08:30</span>Дисней-клуб</a>
+      <a class="vnav__link" href="/multklub"><span class="vnav__time">08:30</span>Мультклуб</a>
       <a class="vnav__link" href="/igry"><span class="vnav__time">14:10</span>Приставка</a>
       <a class="vnav__link is-active" href="/pc/" aria-current="page"><span class="vnav__time">17:40</span>Компьютерный клуб</a>
       <a class="vnav__link" href="/televizor"><span class="vnav__time">19:30</span>Телевизор</a>
@@ -40,7 +40,7 @@
     <div class="vmenu__col">
       <div class="vmenu__eyebrow mono">Программа дня</div>
       <ol class="vmenu__rooms">
-        <li style="--d:0"><a class="vmenu__room" href="/multklub" data-img="/images/v2/ch-disney.webp"><span class="vmenu__time">08:30</span><span class="vmenu__label">Дисней-клуб</span><span class="vmenu__when">Воскресенье, утро</span></a></li>
+        <li style="--d:0"><a class="vmenu__room" href="/multklub" data-img="/images/v2/ch-disney.webp"><span class="vmenu__time">08:30</span><span class="vmenu__label">Мультклуб</span><span class="vmenu__when">Воскресенье, утро</span></a></li>
         <li style="--d:1"><a class="vmenu__room" href="/igry" data-img="/images/v2/ch-games.webp"><span class="vmenu__time">14:10</span><span class="vmenu__label">Приставка</span><span class="vmenu__when">После школы</span></a></li>
         <li style="--d:2"><a class="vmenu__room is-active" href="/pc/" data-img="/images/v2/ch-pc.webp"><span class="vmenu__time">17:40</span><span class="vmenu__label">Компьютерный клуб</span><span class="vmenu__when">Клуб через дорогу</span></a></li>
         <li style="--d:3"><a class="vmenu__room" href="/televizor" data-img="/images/v2/ch-tv.webp"><span class="vmenu__time">19:30</span><span class="vmenu__label">Телевизор</span><span class="vmenu__when">Вечерний эфир</span></a></li>
@@ -94,10 +94,29 @@
   </div>
 </div>
 <div class="hint">Клик по значку — <b>запустить</b> · <b>Alt+Enter</b> — полный экран в игре · <b>F</b> (<b>А</b>) — полный экран на рабочем столе · <span id="hint-pad">🎮 подключите геймпад и нажмите любую кнопку</span></div>
-<div class="mobile-only"><h1>Только для ПК</h1><p>Компьютерный клуб работает на компьютере с клавиатурой и мышью.</p><p><a href="/" style="color:#b9a6ff">← на главный сайт</a></p></div>
+<section class="mobile-only" aria-label="Витрина компьютерного клуба">
+  <p class="mshop__eyebrow">17:40 · Компьютерный клуб · Витрина дисков</p>
+  <h1><span id="pc-mobile-count">18</span> легенд ПК — <em>прямо в браузере</em></h1>
+  <p class="mshop__lead">Для управления нужны клавиатура и мышь. Открой этот адрес вечером за компьютером (Chrome или Edge) — все игры запускаются без скачивания и установки, с сохранениями.</p>
+  <div class="mshop__actions">
+    <button type="button" class="mshop__btn mshop__btn--primary" id="pc-mobile-share">Отправить ссылку себе для ПК</button>
+    <a class="mshop__btn mshop__btn--ghost" href="/igry">Поиграть с телефона (129 картриджей) →</a>
+  </div>
+  <p class="mshop__status" id="pc-mobile-status" hidden role="status"></p>
+  <div class="mshop__shelfHead">
+    <span class="mshop__shelfTitle">Полка с дисками</span>
+    <span class="mshop__shelfHint">Windows 98 · CD-ROM</span>
+  </div>
+  <div class="cd-shelf" id="pc-mobile-shelf"></div>
+  <div class="mshop__foot">
+    <a href="/">← На главную ВИДИКа</a>
+    <span>vidik90.com/pc/</span>
+  </div>
+</section>
 <script src="/pc/desk/head.js"></script>
 <script src="/pc/fullscreen-keys.js?v=1"></script>
 <script src="/pc/desk/desk.js?v=club-unified-v4"></script>
+<script src="/pc/desk/mobile.js?v=1" defer></script>
 <script src="/pc/desk/parallax.js"></script>
 </body>
 </html>

@@ -84,7 +84,7 @@ export function FilmPage({ group }: { group: 'salon' | 'disney' }) {
 
             <div>
               <div className="mono">
-                {group === 'salon' ? 'Видеосалон' : 'Дисней-клуб'} · {film.year}
+                {group === 'salon' ? 'Видеосалон' : 'Мультклуб'} · {film.year}
               </div>
               <h1 className="display display--l" style={{ margin: '10px 0' }}>
                 {film.title}

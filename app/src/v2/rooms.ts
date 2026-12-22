@@ -16,7 +16,7 @@ export type Room = {
 export const ROOMS: Room[] = [
   {
     id: 'disney',
-    label: 'Дисней-клуб',
+    label: 'Мультклуб',
     time: '08:30',
     when: 'Воскресенье, утро',
     image: '/images/v2/ch-disney.webp',
