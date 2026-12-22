@@ -1,5 +1,8 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { matchPath, useLocation } from 'react-router-dom';
+
+const YM_ID = 115275394;
+type YmWindow = Window & { ym?: (id: number, action: string, ...args: unknown[]) => void };
 
 // Заголовок, описание, canonical и robots для каждого адреса.
 // Правило: без реальных названий фильмов, игр и торговых марок. Только общие слова про 90-е.
@@ -60,20 +63,30 @@ function setCanonical(href: string | null) {
 }
 
 export function RouteMeta() {
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
+  const prevUrl = useRef<string | null>(null);
   useEffect(() => {
     const meta = metaFor(pathname);
-    if (!meta) return;
-    const path = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
-    document.title = meta.title;
-    setMetaTag('name', 'description', meta.description);
-    setMetaTag('property', 'og:title', meta.title);
-    setMetaTag('property', 'og:description', meta.description);
-    setMetaTag('property', 'og:url', ORIGIN + path);
-    setMetaTag('name', 'robots', meta.index ? null : 'noindex, follow');
-    setCanonical(meta.index ? ORIGIN + path : null);
-    const ld = document.getElementById('ld-page');
-    if (ld && ld.dataset.path !== path) ld.remove();
-  }, [pathname]);
+    if (meta) {
+      const path = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
+      document.title = meta.title;
+      setMetaTag('name', 'description', meta.description);
+      setMetaTag('property', 'og:title', meta.title);
+      setMetaTag('property', 'og:description', meta.description);
+      setMetaTag('property', 'og:url', ORIGIN + path);
+      setMetaTag('name', 'robots', meta.index ? null : 'noindex, follow');
+      setCanonical(meta.index ? ORIGIN + path : null);
+      const ld = document.getElementById('ld-page');
+      if (ld && ld.dataset.path !== path) ld.remove();
+    }
+    const currentUrl = window.location.href;
+    if (prevUrl.current !== null && prevUrl.current !== currentUrl) {
+      (window as YmWindow).ym?.(YM_ID, 'hit', currentUrl, {
+        title: document.title,
+        referer: prevUrl.current,
+      });
+    }
+    prevUrl.current = currentUrl;
+  }, [pathname, search]);
   return null;
 }
