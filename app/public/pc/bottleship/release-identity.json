@@ -111,7 +111,7 @@
           "lcid": 1049
         }
       },
-      "url": "https://media.art-ai.studio/pc/releases/age-of-empires-full-v1/AgeOfEmpires.wgb",
+      "url": "https://media.vidik90.com/pc/releases/age-of-empires-full-v1/AgeOfEmpires.wgb",
       "savesIncluded": false
     },
     "heroes3-full": {
@@ -154,7 +154,7 @@
           ]
         }
       },
-      "url": "https://media.art-ai.studio/pc/releases/heroes3-complete-full-v1/Heroes3Complete.wgb",
+      "url": "https://media.vidik90.com/pc/releases/heroes3-complete-full-v1/Heroes3Complete.wgb",
       "savesIncluded": false
     },
     "max-payne-full": {
@@ -186,7 +186,7 @@
         },
         "args": "-skipstartup"
       },
-      "url": "https://media.art-ai.studio/pc/releases/max-payne-full-v1/MaxPayne.wgb",
+      "url": "https://media.vidik90.com/pc/releases/max-payne-full-v1/MaxPayne.wgb",
       "savesIncluded": false
     },
     "max-payne2-full": {
@@ -218,7 +218,7 @@
         },
         "args": "-skipstartup"
       },
-      "url": "https://media.art-ai.studio/pc/releases/max-payne2-full-v1/MaxPayne2.wgb",
+      "url": "https://media.vidik90.com/pc/releases/max-payne2-full-v1/MaxPayne2.wgb",
       "savesIncluded": false,
       "runtime": {
         "kind": "mp2-graphics-candidate-v1",
@@ -291,7 +291,7 @@
         },
         "args": ""
       },
-      "url": "https://media.art-ai.studio/pc/releases/generals-full-v1/Generals.wgb",
+      "url": "https://media.vidik90.com/pc/releases/generals-full-v1/Generals.wgb",
       "savesIncluded": false,
       "runtime": {
         "kind": "shared-frozen-compatibility-candidate",
@@ -337,7 +337,7 @@
         }
       },
       "registrySha256": "a524a01a140d1bc640c1a3ae84e626b51f7a609d1dee3b8fc1620666014f2640",
-      "url": "https://media.art-ai.studio/pc/releases/renegade-full-v1/Renegade.wgb",
+      "url": "https://media.vidik90.com/pc/releases/renegade-full-v1/Renegade.wgb",
       "savesIncluded": false,
       "runtime": {
         "kind": "shared-frozen-compatibility-candidate",
@@ -385,7 +385,7 @@
         }
       },
       "registrySha256": "d59a8051446d131bc99a68beab78ea4f384399c870c59a505590f15c1ddcc2df",
-      "url": "https://media.art-ai.studio/pc/releases/starcraft-full-ru-v1/StarCraft-RU-FULL-candidate.wgb",
+      "url": "https://media.vidik90.com/pc/releases/starcraft-full-ru-v1/StarCraft-RU-FULL-candidate.wgb",
       "savesIncluded": false,
       "expansionIncluded": false,
       "presentation": {
@@ -447,7 +447,7 @@
         }
       },
       "registrySha256": "ffb641fff3f09eea3a9637160ac31f8d3d26bd2d1fed701007ca56b6d3c1759f",
-      "url": "https://media.art-ai.studio/pc/releases/stronghold-full-ru-v1/Stronghold-RU-FULL-candidate.wgb",
+      "url": "https://media.vidik90.com/pc/releases/stronghold-full-ru-v1/Stronghold-RU-FULL-candidate.wgb",
       "savesIncluded": false,
       "runtime": {
         "kind": "stronghold-wmclose-callback-candidate-v1",
@@ -546,7 +546,7 @@
         }
       },
       "registrySha256": "ffb641fff3f09eea3a9637160ac31f8d3d26bd2d1fed701007ca56b6d3c1759f",
-      "url": "https://media.art-ai.studio/pc/releases/rtcw-full-ru-v1/RTCW-RU-FULL-release-20261016.wgb",
+      "url": "https://media.vidik90.com/pc/releases/rtcw-full-ru-v1/RTCW-RU-FULL-release-20261016.wgb",
       "savesIncluded": false,
       "runtime": {
         "kind": "exact-accepted-frozen-rtcw-runtime",
@@ -603,7 +603,7 @@
         }
       },
       "registrySha256": "ffb641fff3f09eea3a9637160ac31f8d3d26bd2d1fed701007ca56b6d3c1759f",
-      "url": "https://media.art-ai.studio/pc/releases/nfsu-full-v1/NFSUnderground.wgb",
+      "url": "https://media.vidik90.com/pc/releases/nfsu-full-v1/NFSUnderground.wgb",
       "savesIncluded": false,
       "runtime": {
         "kind": "shared-frozen-runtime",

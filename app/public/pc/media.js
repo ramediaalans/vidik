@@ -1,9 +1,9 @@
-/* Откуда грузить данные игр (pc/games/): локально — с этого же сервера, на сайте — из R2 (media.art-ai.studio/pc/).
+/* Откуда грузить данные игр (pc/games/): локально — с этого же сервера, на сайте — из R2 (media.vidik90.com/pc/).
    ?media=local — принудительно с текущего домена, ?media=r2 — принудительно из R2.
    pcFetchGame(путь, onProgress) — скачивание с прогрессом; файл сохраняется в Cache Storage браузера,
    повторный запуск без скачивания. pcProgress / pcProgressDone / pcProgressError — плашка «Загрузка игры». */
 (function () {
-  var R2 = 'https://media.art-ai.studio/pc/';
+  var R2 = 'https://media.vidik90.com/pc/';
   var h = location.hostname, s = location.search, top = '';
   try { top = window.top.location.search; } catch (e) {}
   var q = s + '&' + top;

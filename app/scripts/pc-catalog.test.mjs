@@ -28,7 +28,7 @@ test('Fallout manifest stays immutable and isolated from production media',()=>{
  assert.equal(m.files.length,22);assert.equal(m.totalBytes,717229201);
  assert.equal(m.files.reduce((n,f)=>n+f.bytes,0),m.totalBytes);
  for(const f of m.files) {
-  const url=new URL(f.url);assert.equal(url.origin,'https://media.art-ai.studio');
+  const url=new URL(f.url);assert.equal(url.origin,'https://media.vidik90.com');
   assert.ok(url.pathname.startsWith('/pc/releases/fallout-ce-f40-final/assets/'));
   assert.ok(!f.path.includes('..')&&!f.path.startsWith('/'));assert.match(f.sha256,/^[a-f0-9]{64}$/);assert.ok(!/savegame/i.test(f.path));
  }

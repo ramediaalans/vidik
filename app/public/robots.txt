@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://art-ai.studio/sitemap.xml
+Sitemap: https://vidik90.com/sitemap.xml

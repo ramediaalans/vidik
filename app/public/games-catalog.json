@@ -7,7 +7,7 @@
     "enabled": true,
     "year": "1997",
     "genre": "RTS",
-    "wgbUrl": "https://media.art-ai.studio/pc/releases/age-of-empires-full-v1/AgeOfEmpires.wgb",
+    "wgbUrl": "https://media.vidik90.com/pc/releases/age-of-empires-full-v1/AgeOfEmpires.wgb",
     "preload": true
   },
   {
@@ -18,7 +18,7 @@
     "enabled": true,
     "year": "1999",
     "genre": "Пошаговая стратегия",
-    "wgbUrl": "https://media.art-ai.studio/pc/releases/heroes3-complete-full-v1/Heroes3Complete.wgb",
+    "wgbUrl": "https://media.vidik90.com/pc/releases/heroes3-complete-full-v1/Heroes3Complete.wgb",
     "preload": true
   },
   {
@@ -29,7 +29,7 @@
     "enabled": true,
     "year": "2001",
     "genre": "Экшен",
-    "wgbUrl": "https://media.art-ai.studio/pc/releases/max-payne-full-v1/MaxPayne.wgb",
+    "wgbUrl": "https://media.vidik90.com/pc/releases/max-payne-full-v1/MaxPayne.wgb",
     "preload": true
   },
   {
@@ -40,7 +40,7 @@
     "enabled": true,
     "year": "2003",
     "genre": "Экшен",
-    "wgbUrl": "https://media.art-ai.studio/pc/releases/max-payne2-full-v1/MaxPayne2.wgb",
+    "wgbUrl": "https://media.vidik90.com/pc/releases/max-payne2-full-v1/MaxPayne2.wgb",
     "preload": true
   },
   {
@@ -51,7 +51,7 @@
     "enabled": true,
     "year": "2003",
     "genre": "RTS",
-    "wgbUrl": "https://media.art-ai.studio/pc/releases/generals-full-v1/Generals.wgb",
+    "wgbUrl": "https://media.vidik90.com/pc/releases/generals-full-v1/Generals.wgb",
     "preload": true
   },
   {
@@ -62,7 +62,7 @@
     "enabled": true,
     "year": "2002",
     "genre": "Шутер",
-    "wgbUrl": "https://media.art-ai.studio/pc/releases/renegade-full-v1/Renegade.wgb",
+    "wgbUrl": "https://media.vidik90.com/pc/releases/renegade-full-v1/Renegade.wgb",
     "preload": true
   },
   {
@@ -73,7 +73,7 @@
     "enabled": true,
     "year": "1998",
     "genre": "RTS",
-    "wgbUrl": "https://media.art-ai.studio/pc/releases/starcraft-full-ru-v1/StarCraft-RU-FULL-candidate.wgb",
+    "wgbUrl": "https://media.vidik90.com/pc/releases/starcraft-full-ru-v1/StarCraft-RU-FULL-candidate.wgb",
     "preload": true
   },
   {
@@ -84,7 +84,7 @@
     "enabled": true,
     "year": "2001",
     "genre": "Стратегия",
-    "wgbUrl": "https://media.art-ai.studio/pc/releases/stronghold-full-ru-v1/Stronghold-RU-FULL-candidate.wgb",
+    "wgbUrl": "https://media.vidik90.com/pc/releases/stronghold-full-ru-v1/Stronghold-RU-FULL-candidate.wgb",
     "preload": true
   },
   {
@@ -95,7 +95,7 @@
     "enabled": true,
     "year": "2001",
     "genre": "FPS",
-    "wgbUrl": "https://media.art-ai.studio/pc/releases/rtcw-full-ru-v1/RTCW-RU-FULL-release-20261016.wgb",
+    "wgbUrl": "https://media.vidik90.com/pc/releases/rtcw-full-ru-v1/RTCW-RU-FULL-release-20261016.wgb",
     "preload": true
   },
   {
@@ -106,7 +106,7 @@
     "enabled": true,
     "year": "2003",
     "genre": "Гонки",
-    "wgbUrl": "https://media.art-ai.studio/pc/releases/nfsu-full-v1/NFSUnderground.wgb",
+    "wgbUrl": "https://media.vidik90.com/pc/releases/nfsu-full-v1/NFSUnderground.wgb",
     "preload": true
   }
 ]

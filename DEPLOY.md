@@ -6,7 +6,7 @@
 
 | Параметр | Текущее назначение |
 | --- | --- |
-| Публичный сайт | https://art-ai.studio |
+| Публичный сайт | https://vidik90.com |
 | Репозиторий | https://github.com/ramediaalans/vidik |
 | Production-ветка | `main` |
 | Триггер публикации | push в `origin/main` |
@@ -20,7 +20,7 @@
 
 ## 2. Переменные сборки
 
-- `VITE_MEDIA_BASE=https://media.art-ai.studio` — для тяжёлого медиа в R2.
+- `VITE_MEDIA_BASE=https://media.vidik90.com` — для тяжёлого медиа в R2.
 - `VITE_BASE` — `/` или отсутствует для текущего корневого домена. Конфиг читает её из `process.env`; при локальном изменении задавать в окружении команды сборки.
 - Параметры публикации в Cloudflare должны быть заданы в соответствующем окружении production/preview. Локальный `.env` игнорируется Git и не приезжает автоматически в CI.
 - Vite берёт envDir из корня репозитория. Префикс VITE означает публичные значения, не секреты.
@@ -36,9 +36,9 @@
 | --- | --- |
 | `_redirects` | 301 со старых адресов: `/filmy` → `/videosalon`, `/multfilmy` → `/multklub`, `/disney-klub(/*)` → `/multklub(/:splat)` |
 | `_routes.json` | на каких путях запускается функция `functions/_middleware.js` (не на статике) |
-| `functions/_middleware.js` | 301 с `www.art-ai.studio` на `https://art-ai.studio` с сохранением пути и параметров; код 404 для неизвестных адресов (в том числе несуществующих карточек `/videosalon/<slug>` и т. п. — см. «Пререндер») |
+| `functions/_middleware.js` | 301 с `www.vidik90.com` на `https://vidik90.com` с сохранением пути и параметров; код 404 для неизвестных адресов (в том числе несуществующих карточек `/videosalon/<slug>` и т. п. — см. «Пререндер») |
 | `functions/csp-report.js` | приёмник отчётов `Content-Security-Policy-Report-Only` (`report-uri /csp-report`): пишет нарушение в логи функции (Real-time Logs Pages), отвечает 204 |
-| `assets/404.html` и такой же `404.html` в `images/`, `fonts/`, `films/`, `video/`, `ui/`, `pc/` (`music/`, `roms/`, `cores/` в Git не входят — они на `media.art-ai.studio`) | ответ 404 (`no-store`) для отсутствующих файлов в папках статики, чтобы не кэшировать SPA под именем файла. Добавляя новую папку статики в `_routes.json` (exclude), положить туда такой же `404.html` |
+| `assets/404.html` и такой же `404.html` в `images/`, `fonts/`, `films/`, `video/`, `ui/`, `pc/` (`music/`, `roms/`, `cores/` в Git не входят — они на `media.vidik90.com`) | ответ 404 (`no-store`) для отсутствующих файлов в папках статики, чтобы не кэшировать SPA под именем файла. Добавляя новую папку статики в `_routes.json` (exclude), положить туда такой же `404.html` |
 | `robots.txt`, `sitemap.xml` | правила для роботов и список разделов |
 
 Адрес раздела мультфильмов — **`/multklub`** (название раздела на сайте прежнее). Старый `/disney-klub` оставлен только как 301.
@@ -53,13 +53,13 @@
 
 **HSTS:** `Strict-Transport-Security: max-age=31536000` (1 год) только для основного домена, **без `includeSubDomains` и без `preload`** — поддомены (`mcp`, `media`, почтовые) им не затрагиваются. Отмена HSTS не мгновенная: браузеры, уже получившие заголовок, требуют https до года. Перед любым переносом основного домена туда, где может не быть https, сначала заранее сократить `max-age`.
 
-Настройки зоны Cloudflare (не в репозитории): SSL — Full (strict), Always Use HTTPS — вкл., минимальная версия TLS — 1.2 (с 2026-10-03). Адреса Pages (`art-ai.studio`, `www`) и так принимают только TLS 1.2+.
+Настройки зоны Cloudflare (не в репозитории): SSL — Full (strict), Always Use HTTPS — вкл., минимальная версия TLS — 1.2 (с 2026-10-03). Адреса Pages (`vidik90.com`, `www`) и так принимают только TLS 1.2+.
 
-После изменения `_headers` старые заголовки могут оставаться в кэше Cloudflare у уже закэшированных файлов (robots.txt, картинки). Проверять заголовки реальным запросом; при необходимости сбрасывать кэш только хоста `art-ai.studio`, не всей зоны.
+После изменения `_headers` старые заголовки могут оставаться в кэше Cloudflare у уже закэшированных файлов (robots.txt, картинки). Проверять заголовки реальным запросом; при необходимости сбрасывать кэш только хоста `vidik90.com`, не всей зоны.
 
 В `_headers` годовой `immutable`-кэш только у файлов с хешем в имени: `/assets/*`, `/fonts/*`, `/pc/engines/*`. У `/images/*`, `/films/*`, `/video/*` имена постоянные, поэтому там `max-age` 7 дней + `stale-while-revalidate` 30 дней. **Перезапись изображения под старым именем дойдёт до пользователей не сразу (до недели и дольше в фоне).** Если замена нужна немедленно — новое имя файла и обновлённые ссылки.
 
-Open Graph уже настроен в `app/index.html`: абсолютные `og:url` и `og:image` указывают на art-ai.studio. Старое указание «добавить абсолютные OG-ссылки» выполнено.
+Open Graph уже настроен в `app/index.html`: абсолютные `og:url` и `og:image` указывают на vidik90.com. Старое указание «добавить абсолютные OG-ссылки» выполнено.
 
 Кэш остальных статических файлов в `_headers`: `/fonts/*` — год `immutable` (имена шрифтов с хешем), `favicon.svg` и `icons.svg` — 1 день + `stale-while-revalidate`.
 
@@ -70,13 +70,13 @@ Open Graph уже настроен в `app/index.html`: абсолютные `og
 **IndexNow:** ключ `app/public/005ac82484595202b05717eafc4e3610.txt` (должен отдаваться на сайте с кодом 200). Отправка адресов из sitemap в Яндекс и indexnow.org — `node _backups\indexnow_submit.mjs [пути]` (скрипт лежит вне репозитория, в `E:\AI-workspace\sandbox\_backups`).
 
 **Настройки зоны Cloudflare вне репозитория (с 4 окт 2026):**
-- Cache Rules: `media.art-ai.studio` `/pc/*`, `/cores/*` — кэш на краю 30 дней; `art-ai.studio/pc/engines/*` — по заголовкам. Скрипт `_backups\cf_cache_rules_set.mjs` (откат `--rollback`).
-- WAF custom rule: на `art-ai.studio` и `www` запросы `*.php`, `/wp*`, `/.env`, `/.git` → 403. Скрипт `_backups\cf_waf_set.mjs` (откат `--rollback`).
+- Cache Rules: `media.vidik90.com` `/pc/*`, `/cores/*` — кэш на краю 30 дней; `vidik90.com/pc/engines/*` — по заголовкам. Скрипт `_backups\cf_cache_rules_set.mjs` (откат `--rollback`).
+- WAF custom rule: на `vidik90.com` и `www` запросы `*.php`, `/wp*`, `/.env`, `/.git` → 403. Скрипт `_backups\cf_waf_set.mjs` (откат `--rollback`).
 - AI Crawl Control: политика Training = Allow; заблокированы только Bytespider, TikTok Spider, CCBot. Search/Agent — Allow. Bot Preference Sync включён (robots.txt остаётся `Allow: /`). Меняется только в панели (токену прав не хватает).
 - Early Hints выключены.
-- С 5 окт 2026 (скрипт `_backups\cf_media_rules.mjs` — добавляет правило через POST, остальные не трогает): WAF — блок хотлинка `media.art-ai.studio`, если Referer не пустой и не `https://art-ai.studio/`, `https://www.art-ai.studio/`, `*.vidik.pages.dev`, `localhost`; Cache Rule — `media` `/roms/*`, `/music/*` на краю 30 дней.
+- С 5 окт 2026 (скрипт `_backups\cf_media_rules.mjs` — добавляет правило через POST, остальные не трогает): WAF — блок хотлинка `media.vidik90.com`, если Referer не пустой и не `https://vidik90.com/`, `https://www.vidik90.com/`, `*.vidik.pages.dev`, `localhost`; Cache Rule — `media` `/roms/*`, `/music/*` на краю 30 дней.
 - **Внимание:** `cf_waf_set.mjs` и `cf_cache_rules_set.mjs` делают PUT всего набора — сотрут правила выше и правило AI Crawl Control. Новые правила добавлять только по одному (как `cf_media_rules.mjs`) или в панели.
-- CORS бакета media пускает только `art-ai.studio`: на превью `*.vidik.pages.dev` игры и музыка не грузятся — это ожидаемо.
+- CORS бакета media пускает только `vidik90.com`: на превью `*.vidik.pages.dev` игры и музыка не грузятся — это ожидаемо.
 
 ## 4. R2: отдельная публикация медиа
 
@@ -84,7 +84,7 @@ Open Graph уже настроен в `app/index.html`: абсолютные `og
 | --- | --- |
 | Bucket | `vidik-media` |
 | rclone remote локальной машины | `r2:` |
-| Публичный хост | https://media.art-ai.studio |
+| Публичный хост | https://media.vidik90.com |
 | Префиксы | `roms/`, `music/`, `cores/` |
 | Локальные копии | `app/public/roms/`, `music/`, `cores/` |
 
@@ -143,8 +143,8 @@ git push origin main
 ## 6. После публикации
 
 1. Проверить успешность production-сборки Cloudflare Pages, если есть доступ; не путать с успешным push.
-2. Проверить https://art-ai.studio и затронутые внутренние URL напрямую/после refresh.
-3. Убедиться, что новые медиа доступны через media.art-ai.studio и плеер их загружает.
+2. Проверить https://vidik90.com и затронутые внутренние URL напрямую/после refresh.
+3. Убедиться, что новые медиа доступны через media.vidik90.com и плеер их загружает.
 4. При замене картинки проверить кэш и фактически новую версию.
 5. Если статус деплоя не проверен, явно сообщить это пользователю.
 6. Сбросить кэш хоста: `node _backups\cf_purge_host.mjs`; при новых/изменённых разделах — отправить IndexNow (`node _backups\indexnow_submit.mjs`).

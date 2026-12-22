@@ -1,7 +1,7 @@
 // Индексируемые разделы. Читаются и приложением (seo.tsx), и скриптом scripts/prerender.mjs после сборки.
 // Только данные, без импортов: файл должен запускаться в Node напрямую.
 
-export const ORIGIN = 'https://art-ai.studio';
+export const ORIGIN = 'https://vidik90.com';
 
 export type Meta = { title: string; description: string; index: boolean };
 

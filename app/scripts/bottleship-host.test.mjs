@@ -20,7 +20,7 @@ test('frozen dependency closure remains byte-identical to the accepted release',
  for(const f of identity.files){const b=fs.readFileSync(path.join(root,f.path));assert.equal(b.length,f.bytes);assert.equal(crypto.createHash('sha256').update(b).digest('hex'),f.sha256,f.path)}
 });
 test('only selected full games are in BottleShip catalog; no expansion or save migration',()=>{
- const list=JSON.parse(fs.readFileSync(path.join(root,'games-catalog.json'),'utf8'));assert.deepEqual(list.map(g=>g.id),['age-of-empires-full','heroes3-full','max-payne-full','max-payne2-full','generals-full','renegade-full','starcraft-full-ru','stronghold-full-ru','rtcw-full-ru','nfsu-full']);assert.equal(list[0].id,'age-of-empires-full');assert.equal(list[0].preload,true);assert.ok(list[0].wgbUrl.startsWith('https://media.art-ai.studio/pc/releases/age-of-empires-full-v1/'));
+ const list=JSON.parse(fs.readFileSync(path.join(root,'games-catalog.json'),'utf8'));assert.deepEqual(list.map(g=>g.id),['age-of-empires-full','heroes3-full','max-payne-full','max-payne2-full','generals-full','renegade-full','starcraft-full-ru','stronghold-full-ru','rtcw-full-ru','nfsu-full']);assert.equal(list[0].id,'age-of-empires-full');assert.equal(list[0].preload,true);assert.ok(list[0].wgbUrl.startsWith('https://media.vidik90.com/pc/releases/age-of-empires-full-v1/'));
  const id=JSON.parse(fs.readFileSync(path.join(root,'pc/bottleship/release-identity.json'),'utf8')).games['age-of-empires-full'];assert.equal(id.manifest.gameId,'app:age-of-empires');assert.equal(id.manifest.entrypoint,'rom/EMPIRES.EXE');assert.equal(id.savesIncluded,false);
 });
 test('isolation is scoped to the PC section and frozen workers, never the main site',()=>{
@@ -158,7 +158,7 @@ test('Heroes III preserves the full accepted bundle manifest and separate identi
  assert.equal(id.bytes,1166223179);assert.equal(id.sha256,'8ef4817665052606dd5820de101b14184f5ea5889f2c288a7d29a59ebea801bb');
  assert.equal(id.manifest.gameId,'app:heroes-iii-complete');assert.equal(id.manifest.entrypoint,'rom/Heroes3.exe');
  assert.equal(id.manifest.emulator.memory.ram,67108864);assert.ok(id.manifest.emulator.createDirs.includes('Games'));assert.equal(id.savesIncluded,false);
- const list=JSON.parse(fs.readFileSync(path.join(root,'games-catalog.json'),'utf8'));const g=list.find(g=>g.id==='heroes3-full');assert.equal(g.wgbUrl,id.url);assert.equal(g.preload,true);assert.match(id.url,/^https:\/\/media\.art-ai\.studio\/pc\/releases\/heroes3-complete-full-v1\//);
+ const list=JSON.parse(fs.readFileSync(path.join(root,'games-catalog.json'),'utf8'));const g=list.find(g=>g.id==='heroes3-full');assert.equal(g.wgbUrl,id.url);assert.equal(g.preload,true);assert.match(id.url,/^https:\/\/media\.vidik90\.com\/pc\/releases\/heroes3-complete-full-v1\//);
 });
 test('loading dialog and icon use the selected full game instead of AoE labels',()=>{
  const f=fixture(undefined,'heroes3-full');assert.equal(f.c.document.title,'Heroes III Complete — Компьютерный клуб');
@@ -179,7 +179,7 @@ test('Max Payne uses the byte-identical accepted full bundle and original launch
  const id=JSON.parse(fs.readFileSync(path.join(root,'pc/bottleship/release-identity.json'),'utf8')).games['max-payne-full'];
  assert.equal(id.bytes,838583625);assert.equal(id.sha256,'e6e3cc952b1289af5df459d2c5e63398ab4bcb953ec2228253168b7429d42004');
  assert.equal(id.manifest.gameId,'app:max-payne');assert.equal(id.manifest.entrypoint,'rom/MaxPayne_Cracked.exe');assert.equal(id.manifest.args,'-skipstartup');assert.equal(id.manifest.emulator.memory.ram,134217728);assert.equal(id.manifest.emulator.codepage,1251);assert.equal(id.savesIncluded,false);
- const list=JSON.parse(fs.readFileSync(path.join(root,'games-catalog.json'),'utf8'));assert.equal(list.find(g=>g.id==='max-payne-full').wgbUrl,id.url);assert.ok(id.url.startsWith('https://media.art-ai.studio/pc/releases/max-payne-full-v1/'));
+ const list=JSON.parse(fs.readFileSync(path.join(root,'games-catalog.json'),'utf8'));assert.equal(list.find(g=>g.id==='max-payne-full').wgbUrl,id.url);assert.ok(id.url.startsWith('https://media.vidik90.com/pc/releases/max-payne-full-v1/'));
  const g=JSON.parse(fs.readFileSync(path.join(root,'pc/games.json'),'utf8')).find(g=>g.id==='max-payne-full');assert.equal(g.page,'bottleship/index.html?game=max-payne-full');assert.ok(g.isolated);
 });
 test('Max Payne dialog is selected and clean native exit returns to desktop',()=>{
@@ -192,7 +192,7 @@ test('Max Payne crash is never hidden by AoE-only teardown recovery',async()=>{
 test('Max Payne 2 preserves accepted full bundle, XP profile and original startup arguments',()=>{
  const id=JSON.parse(fs.readFileSync(path.join(root,'pc/bottleship/release-identity.json'),'utf8')).games['max-payne2-full'];
  assert.equal(id.bytes,1733122679);assert.equal(id.sha256,'0860eafac56750be235c504157387501d2848c1fd5e84e51de1e17e5157db9b2');assert.equal(id.manifest.gameId,'app:max-payne-2');assert.equal(id.manifest.entrypoint,'rom/MP2.exe');assert.equal(id.manifest.args,'-skipstartup');assert.equal(id.manifest.emulator.memory.ram,67108864);assert.deepEqual(id.manifest.emulator.osVersion,{major:5,minor:1,build:2600,platformId:2});assert.equal(id.manifest.emulator.codepage,1251);assert.equal(id.savesIncluded,false);
- const list=JSON.parse(fs.readFileSync(path.join(root,'games-catalog.json'),'utf8'));assert.equal(list.find(g=>g.id==='max-payne2-full').wgbUrl,id.url);assert.ok(id.url.startsWith('https://media.art-ai.studio/pc/releases/max-payne2-full-v1/'));
+ const list=JSON.parse(fs.readFileSync(path.join(root,'games-catalog.json'),'utf8'));assert.equal(list.find(g=>g.id==='max-payne2-full').wgbUrl,id.url);assert.ok(id.url.startsWith('https://media.vidik90.com/pc/releases/max-payne2-full-v1/'));
  const g=JSON.parse(fs.readFileSync(path.join(root,'pc/games.json'),'utf8')).find(g=>g.id==='max-payne2-full');assert.equal(g.page,'bottleship/index.html?game=max-payne2-full');assert.ok(g.isolated);assert.equal(g.icon,'icons/max-payne2.ico');
 });
 test('Max Payne 2 title and native clean exit use the existing shared host',()=>{
@@ -239,7 +239,7 @@ test('MP2 user-accepted graphics release remains pinned while adding Generals',(
 test('Renegade retains the full package, registry identity and original launch profile',()=>{
  const all=JSON.parse(fs.readFileSync(path.join(root,'pc/bottleship/release-identity.json'),'utf8'));const id=all.games['renegade-full'];
  assert.equal(id.bytes,1089244664);assert.equal(id.sha256,'2838d378ad1b385240e88bafec4a3c4f18349e9e5a5b60e4afedb1cf8c64d2dd');assert.equal(id.registrySha256,'a524a01a140d1bc640c1a3ae84e626b51f7a609d1dee3b8fc1620666014f2640');assert.equal(id.manifest.gameId,'app:c-c-renegade');assert.equal(id.manifest.entrypoint,'rom/game.exe');assert.equal(id.manifest.args,undefined);assert.equal(id.manifest.emulator.memory.ram,67108864);assert.deepEqual(id.manifest.emulator.screenResolution,{width:640,height:480,bpp:16});assert.deepEqual(id.manifest.emulator.osVersion,{major:4,minor:10,build:2222,platformId:1});assert.equal(id.savesIncluded,false);assert.equal(id.runtime.worker,all.worker);assert.equal(id.runtime.settingsForced,false);
- const list=JSON.parse(fs.readFileSync(path.join(root,'games-catalog.json'),'utf8'));assert.equal(list.find(g=>g.id==='renegade-full').wgbUrl,id.url);assert.ok(id.url.startsWith('https://media.art-ai.studio/pc/releases/renegade-full-v1/'));
+ const list=JSON.parse(fs.readFileSync(path.join(root,'games-catalog.json'),'utf8'));assert.equal(list.find(g=>g.id==='renegade-full').wgbUrl,id.url);assert.ok(id.url.startsWith('https://media.vidik90.com/pc/releases/renegade-full-v1/'));
  const g=JSON.parse(fs.readFileSync(path.join(root,'pc/games.json'),'utf8')).find(g=>g.id==='renegade-full');assert.ok(g.isolated);assert.equal(g.icon,'icons/renegade.ico');assert.equal(g.page,'bottleship/index.html?game=renegade-full');
 });
 test('Renegade uses shared worker and normal desktop exit, never AoE crash recovery',async()=>{
@@ -267,7 +267,7 @@ test('Renegade acceptance is pinned to the user-tested deployment without runtim
 test('Stronghold FULL RU keeps the accepted full archive, registry and original profile',()=>{
  const all=JSON.parse(fs.readFileSync(path.join(root,'pc/bottleship/release-identity.json'),'utf8'));const id=all.games['stronghold-full-ru'];
  assert.equal(id.bytes,787580569);assert.equal(id.sha256,'574a4b5de41ecd498bbe12fc42da992ef6c62e2ac22babe01513d963aceaa477');assert.equal(id.registrySha256,'ffb641fff3f09eea3a9637160ac31f8d3d26bd2d1fed701007ca56b6d3c1759f');assert.equal(id.manifest.gameId,'app:stronghold-full-ru-v1');assert.equal(id.manifest.entrypoint,'rom/Stronghold.exe');assert.equal(id.manifest.args,undefined);assert.equal(id.manifest.emulator.memory.ram,268435456);assert.deepEqual(id.manifest.emulator.screenResolution,{width:1024,height:768,bpp:16});assert.equal(id.manifest.emulator.codepage,1251);assert.deepEqual(id.manifest.emulator.createDirs,['Saves']);assert.equal(id.savesIncluded,false);assert.equal(id.runtime.worker,'emulator.worker-stronghold-exit-6c542f4c73cb-v1.js');assert.equal(id.runtime.settingsForced,false);assert.equal(id.runtime.exactLocalAcceptedWorker,false);assert.equal(id.runtime.acceptedSourceMatches.length,5);assert.ok(id.runtime.acceptedSourceMatches.every(x=>x.matchesAcceptedSnapshot));
- const list=JSON.parse(fs.readFileSync(path.join(root,'games-catalog.json'),'utf8'));assert.equal(list.find(g=>g.id==='stronghold-full-ru').wgbUrl,id.url);assert.ok(id.url.startsWith('https://media.art-ai.studio/pc/releases/stronghold-full-ru-v1/'));
+ const list=JSON.parse(fs.readFileSync(path.join(root,'games-catalog.json'),'utf8'));assert.equal(list.find(g=>g.id==='stronghold-full-ru').wgbUrl,id.url);assert.ok(id.url.startsWith('https://media.vidik90.com/pc/releases/stronghold-full-ru-v1/'));
  const g=JSON.parse(fs.readFileSync(path.join(root,'pc/games.json'),'utf8')).find(g=>g.id==='stronghold-full-ru');assert.ok(g.isolated);assert.equal(g.icon,'icons/stronghold.ico');
 });
 test('Stronghold uses shared worker and normal exit, never AoE crash recovery',async()=>{
